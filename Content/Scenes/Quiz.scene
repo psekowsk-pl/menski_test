@@ -1,0 +1,126 @@
+{
+	"ID": "ebe081f944aa7778da1f6eb7c33086ba",
+	"TypeName": "FlaxEngine.SceneAsset",
+	"EngineBuild": 6705,
+	"Data": [
+		{
+			"ID": "ebe081f944aa7778da1f6eb7c33086ba",
+			"TypeName": "FlaxEngine.Scene",
+			"LightmapSettings": {
+				"IndirectLightingIntensity": 1.0,
+				"GlobalObjectsScale": 1.0,
+				"ChartsPadding": 3,
+				"AtlasSize": 1024,
+				"BounceCount": 1,
+				"CompressLightmaps": true,
+				"UseGeometryWithNoMaterials": true,
+				"Quality": 10
+			}
+		},
+		{
+			"ID": "fc4a74104907cd544b51238c03588d14",
+			"TypeName": "Game.QuizManager",
+			"ParentID": "ebe081f944aa7778da1f6eb7c33086ba",
+			"V": {
+	"MainMenuScene": "74a68a984824b4510d12589f199ad68f",
+	"QuestionData": [
+		"26e9c39d4f1bb949c9c674b6658b8727",
+		"faeaa7304d305f471074de92f2e1127d",
+		"1154621c4d2c4e1b99ee94beb2c13140",
+		"2f645c194ae0bc38acc5bc8a443c3176",
+		"603111fa405b62e14975cbb341b76055",
+		"02c57e444a051713da5bc0be50068247",
+		"955193ba4630645bf902f78388db5cb3",
+		"478e9f194baee47d34fffba3d2fa5242",
+		"19dad67540a1ece81f887ba9bd67e549",
+		"447780284dc1922401c063a770f39971"
+	],
+	"VideoBackground": "bad0484145bebbf675a852ae86c8aee1",
+	"VideoPlayer": "8e140d984640e998cf6a23910e8f94a3",
+	"AudioSource": "e4a3096f4dae9f315bbf23b9358fff2f",
+	"NormalQuestionPrefab": "10d48a384ed6a37112e502a1b27bb958",
+	"NormalMultiSelectQuestionPrefab": "596385e94fcf32ae269698b5186f9568",
+	"BoyPrefab": "0a411fff482d07a633c37d98e9b9e7ca",
+	"MenskoscPlusPrefab": "8e9ecc994876eeb0939a0cb5ac5aef2b",
+	"MenskoscMinusPrefab": "0a276d4e497a3cd1cda274bead503ea0",
+	"ResultsPrefab": "92cff1b74f8aa2956c4c3093ed7bcf43"
+}
+		},
+		{
+			"ID": "7b9c64354a8a3ac6b3a87caa5338938f",
+			"TypeName": "FlaxEngine.Camera",
+			"ParentID": "ebe081f944aa7778da1f6eb7c33086ba",
+			"Name": "Camera",
+			"Transform": {
+				"Translation": {
+					"X": 0.0,
+					"Y": 150.0,
+					"Z": -300.0
+				}
+			}
+		},
+		{
+			"ID": "05840ce045e0cbb338642b97d1901004",
+			"TypeName": "FlaxEngine.AudioListener",
+			"ParentID": "7b9c64354a8a3ac6b3a87caa5338938f",
+			"Name": "Audio Listener"
+		},
+		{
+			"ID": "e4a3096f4dae9f315bbf23b9358fff2f",
+			"TypeName": "FlaxEngine.AudioSource",
+			"ParentID": "ebe081f944aa7778da1f6eb7c33086ba",
+			"Name": "AudioSource",
+			"StaticFlags": 0,
+			"Clip": "d814a8314779d5b8a59f43aff826a761",
+			"Volume": 0.25,
+			"Loop": true,
+			"PlayOnStart": true
+		},
+		{
+			"ID": "bad0484145bebbf675a852ae86c8aee1",
+			"PrefabID": "278d489443154e4278a57f8c3926bc8c",
+			"PrefabObjectID": "405ff0194b2e30918c2276aa2f258b1b",
+			"ParentID": "ebe081f944aa7778da1f6eb7c33086ba",
+			"Name": "VideoBackground",
+			"V": {}
+		},
+		{
+			"ID": "116cb92b4f9cad0b677e208c90482040",
+			"PrefabID": "278d489443154e4278a57f8c3926bc8c",
+			"PrefabObjectID": "cea86a8d4ad3ad814408e48cc43347b1",
+			"ParentID": "bad0484145bebbf675a852ae86c8aee1",
+			"Data": {
+	"ResolutionCurve": {},
+	"DpiCurve": {}
+}
+		},
+		{
+			"ID": "1a0275754dd7fe22c6168db78d7e88a9",
+			"PrefabID": "278d489443154e4278a57f8c3926bc8c",
+			"PrefabObjectID": "b08cee2147191759002f3eb00b5ffde2",
+			"ParentID": "116cb92b4f9cad0b677e208c90482040",
+			"Transform": {
+				"Translation": {
+					"X": -42.11480712890625,
+					"Y": -54.505859375,
+					"Z": 0.0
+				}
+			},
+			"Data": {
+	"Brush": {
+		"$type": "FlaxEngine.GUI.VideoBrush, FlaxEngine.CSharp"
+	},
+	"Offsets": {
+		"Left": -1002.1148,
+		"Top": -594.50586
+	}
+}
+		},
+		{
+			"ID": "8e140d984640e998cf6a23910e8f94a3",
+			"PrefabID": "278d489443154e4278a57f8c3926bc8c",
+			"PrefabObjectID": "0f7a61084613ad71071970bca5c01b58",
+			"ParentID": "116cb92b4f9cad0b677e208c90482040"
+		}
+	]
+}

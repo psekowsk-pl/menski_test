@@ -1,0 +1,414 @@
+{
+	"ID": "92cff1b74f8aa2956c4c3093ed7bcf43",
+	"TypeName": "FlaxEngine.Prefab",
+	"EngineBuild": 6705,
+	"Data": [
+	{
+		"ID": "6399de1148015f42bec640a57e6f3262",
+		"TypeName": "FlaxEngine.UICanvas",
+		"Name": "Results",
+		"V": {}
+	},
+	{
+		"ID": "d056d7744bdd8fe2d1228b9aec5c02ff",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "6399de1148015f42bec640a57e6f3262",
+		"Name": "Canvas Scalar",
+		"Control": "FlaxEngine.GUI.CanvasScaler",
+		"Data": {
+	"ResolutionCurve": {
+		"Keyframes": [
+			{
+				"Time": 0.0,
+				"Value": 0.0
+			},
+			{
+				"Time": 480.0,
+				"Value": 0.444
+			},
+			{
+				"Time": 720.0,
+				"Value": 0.666
+			},
+			{
+				"Time": 1080.0,
+				"Value": 1.0
+			},
+			{
+				"Time": 8640.0,
+				"Value": 8.0
+			}
+		]
+	},
+	"DpiCurve": {
+		"Keyframes": [
+			{
+				"Time": 1.0,
+				"Value": 1.0
+			},
+			{
+				"Time": 96.0,
+				"Value": 1.0
+			},
+			{
+				"Time": 200.0,
+				"Value": 2.0
+			},
+			{
+				"Time": 400.0,
+				"Value": 4.0
+			}
+		]
+	},
+	"Scaling": 2,
+	"ScaleFactor": 1.0,
+	"PhysicalUnit": 3,
+	"PhysicalUnitSize": 1.0,
+	"ResolutionMode": 0,
+	"ResolutionMin": {
+		"X": 1280.0,
+		"Y": 720.0
+	},
+	"ResolutionMax": {
+		"X": 7680.0,
+		"Y": 4320.0
+	},
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"AnchorMax": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Offsets": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": 0.0,
+		"Bottom": 0.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.0,
+		"G": 0.0,
+		"B": 0.0,
+		"A": 0.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": true,
+	"AutoFocus": false
+}
+	},
+	{
+		"ID": "8e673151444018bb8de0edab6b20e3f3",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "d056d7744bdd8fe2d1228b9aec5c02ff",
+		"Name": "Score",
+		"Transform": {
+			"Translation": {
+				"X": 250.0,
+				"Y": -170.0,
+				"Z": 0.0
+			}
+		},
+		"Control": "FlaxEngine.GUI.Label",
+		"Data": {
+	"Text": "Test",
+	"CaseOption": 0,
+	"Bold": false,
+	"Italic": false,
+	"TextColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"TextColorHighlighted": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"HorizontalAlignment": 1,
+	"VerticalAlignment": 1,
+	"Wrapping": 0,
+	"BaseLinesGapScale": 1.0,
+	"Font": {
+		"Font": "4508d98f4aa1f0bd59362b81d47e38f4",
+		"Size": 114.0
+	},
+	"Material": null,
+	"Margin": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": 0.0,
+		"Bottom": 0.0
+	},
+	"ClipText": false,
+	"AutoWidth": false,
+	"AutoHeight": false,
+	"AutoFitText": false,
+	"AutoFitTextRange": {
+		"X": 0.1,
+		"Y": 100.0
+	},
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"AnchorMax": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Offsets": {
+		"Left": 200.0,
+		"Right": 500.0,
+		"Top": -200.0,
+		"Bottom": 400.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"BackgroundBrush": {
+		"$type": "FlaxEngine.GUI.TextureBrush, FlaxEngine.CSharp",
+		"Texture": "9ee2cc5f4316c27361acbbb456c1614f",
+		"Filter": 1
+	},
+	"Enabled": true,
+	"Visible": true,
+	"AutoFocus": false
+}
+	},
+	{
+		"ID": "a53e799e4631ca255ea478b59e7a5676",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "d056d7744bdd8fe2d1228b9aec5c02ff",
+		"Name": "Wujaszek",
+		"Transform": {
+			"Translation": {
+				"X": -590.0,
+				"Y": -420.0,
+				"Z": 0.0
+			}
+		},
+		"Control": "FlaxEngine.GUI.Image",
+		"Data": {
+	"Brush": {
+		"$type": "FlaxEngine.GUI.TextureBrush, FlaxEngine.CSharp",
+		"Texture": "855e589d42435fdb185327b01e05d9ce",
+		"Filter": 1
+	},
+	"Margin": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": 0.0,
+		"Bottom": 0.0
+	},
+	"Color": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"MouseOverColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"DisabledTint": {
+		"R": 0.5019608,
+		"G": 0.5019608,
+		"B": 0.5019608,
+		"A": 1.0
+	},
+	"KeepAspectRatio": true,
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"AnchorMax": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Offsets": {
+		"Left": -640.0,
+		"Right": 680.0,
+		"Top": -450.0,
+		"Bottom": 900.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.0,
+		"G": 0.0,
+		"B": 0.0,
+		"A": 0.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": true,
+	"AutoFocus": false
+}
+	},
+	{
+		"ID": "e82b81ca42a20584c74a63988807fe27",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "d056d7744bdd8fe2d1228b9aec5c02ff",
+		"Name": "Menski_Meter",
+		"Transform": {
+			"Translation": {
+				"X": -383.72955322265625,
+				"Y": -610.0,
+				"Z": 0.0
+			}
+		},
+		"Control": "FlaxEngine.GUI.ProgressBar",
+		"Data": {
+	"Method": 0,
+	"Origin": 3,
+	"SmoothingScale": 1.5,
+	"Minimum": 0.0,
+	"Maximum": 50.0,
+	"Value": 0.0,
+	"BarMargin": {
+		"Left": 1.0,
+		"Right": 1.0,
+		"Top": 1.0,
+		"Bottom": 1.0
+	},
+	"BarColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"BarBrush": {
+		"$type": "FlaxEngine.GUI.TextureBrush, FlaxEngine.CSharp",
+		"Texture": "cd7913d14d398495007bf48acb51554a",
+		"Filter": 1
+	},
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"AnchorMax": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Offsets": {
+		"Left": -433.72955,
+		"Right": 200.0,
+		"Top": -640.0,
+		"Bottom": 700.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.03842675,
+		"G": 0.024122454,
+		"B": 0.10980392,
+		"A": 0.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": true,
+	"AutoFocus": true
+}
+	},
+	{
+		"ID": "ba65d41f453fa48a3faa1285d39ce559",
+		"TypeName": "FlaxEngine.AudioSource",
+		"ParentID": "d056d7744bdd8fe2d1228b9aec5c02ff",
+		"Name": "5cm",
+		"Clip": "aa1f8e4a4b10b217dd13e88e33eb4dfd"
+	},
+	{
+		"ID": "ad71740d44b0b3e52c001bbd1fbf8dee",
+		"TypeName": "FlaxEngine.AudioSource",
+		"ParentID": "d056d7744bdd8fe2d1228b9aec5c02ff",
+		"Name": "8cm",
+		"Clip": "c5f404494fc699bdda775ba8b3d7144c"
+	},
+	{
+		"ID": "5530340a4a3e51037951b99875d700da",
+		"TypeName": "FlaxEngine.AudioSource",
+		"ParentID": "d056d7744bdd8fe2d1228b9aec5c02ff",
+		"Name": "69cm",
+		"Clip": "5a7c49b64b22d77a5539cfadaa7d92a0"
+	},
+	{
+		"ID": "3f126c1d4ba70c99b42fdc9bb257c08e",
+		"TypeName": "FlaxEngine.AudioSource",
+		"ParentID": "d056d7744bdd8fe2d1228b9aec5c02ff",
+		"Name": "3m",
+		"Clip": "782b1aef44c0156d670aa9b8988d672d"
+	},
+	{
+		"ID": "31e8f2564af0054b20fa18969a4ec5d8",
+		"TypeName": "FlaxEngine.AudioSource",
+		"ParentID": "d056d7744bdd8fe2d1228b9aec5c02ff",
+		"Name": "Ostroznie",
+		"Clip": "e110d6be45ae5641647809baa8cf174d"
+	}
+]
+}

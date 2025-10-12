@@ -1,0 +1,33 @@
+{
+	"ID": "02c57e444a051713da5bc0be50068247",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 6,
+	"Question": "Jak nazywa się najpotężniejszy grzyb w Gothiczku?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Piekielnik"
+		},
+		{
+			"Id": 2,
+			"Answer": "Mięso kopacza"
+		},
+		{
+			"Id": 3,
+			"Answer": "Pieczarka"
+		},
+		{
+			"Id": 4,
+			"Answer": "O kurwa diabeł"
+		}
+	],
+	"CorrectAnswerId": [
+		1
+	],
+	"CorrectObject": null,
+	"DisableVideo": false
+}
+}

@@ -1,0 +1,36 @@
+{
+	"ID": "1154621c4d2c4e1b99ee94beb2c13140",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 3,
+	"Question": "Wskaż pienknych menszczysn:",
+	"QuestionType": 1,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Billy Herrington"
+		},
+		{
+			"Id": 2,
+			"Answer": "Ricardo Milos"
+		},
+		{
+			"Id": 3,
+			"Answer": "Bezi"
+		},
+		{
+			"Id": 4,
+			"Answer": "Shrek"
+		}
+	],
+	"CorrectAnswerId": [
+		1,
+		2,
+		3,
+		4
+	],
+	"CorrectObject": null,
+	"DisableVideo": false
+}
+}

@@ -1,0 +1,33 @@
+{
+	"ID": "955193ba4630645bf902f78388db5cb3",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 7,
+	"Question": "Jak nazywa się najbardziej ikoniczne danie dla kopaczy ze starego obozu?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Zupa korzenna"
+		},
+		{
+			"Id": 2,
+			"Answer": "Potrawka z chrząszcza"
+		},
+		{
+			"Id": 3,
+			"Answer": "Zupa rybna"
+		},
+		{
+			"Id": 4,
+			"Answer": "Ryż"
+		}
+	],
+	"CorrectAnswerId": [
+		2
+	],
+	"CorrectObject": null,
+	"DisableVideo": false
+}
+}
