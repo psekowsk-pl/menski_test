@@ -1,0 +1,33 @@
+{
+	"ID": "447780284dc1922401c063a770f39971",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 10,
+	"Question": "Czy Gomez wiedział o wymordowaniu magów ognia?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Wiedział."
+		},
+		{
+			"Id": 2,
+			"Answer": "To nie jest tak, że wiedział, czy nie wiedział. Gdybym miał powiedzieć, co uważam, to powiedziałbym, że podjął dobrą decyzję i chuj Corristo w dupę."
+		},
+		{
+			"Id": 3,
+			"Answer": "Nie ma takiego dowodu, powtarzam jeszcze raz: Jest nagroda 1000 bryłek rudy dla człowieka, który wskaże cień dowodu, że Gomez wiedział o zabiciu magów ognia."
+		},
+		{
+			"Id": 4,
+			"Answer": "To wina tej czerwonej kurwy Miltena."
+		}
+	],
+	"CorrectAnswerId": [
+		1
+	],
+	"CorrectObject": null,
+	"DisableVideo": false
+}
+}

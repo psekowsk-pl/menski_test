@@ -1,0 +1,33 @@
+{
+	"ID": "603111fa405b62e14975cbb341b76055",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 5,
+	"Question": "Przyznaj rangę dla Billiego Herringtona:",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Mężczyzna"
+		},
+		{
+			"Id": 2,
+			"Answer": "Jakiś randomowy gej"
+		},
+		{
+			"Id": 3,
+			"Answer": "Kulturysta"
+		},
+		{
+			"Id": 4,
+			"Answer": "Najpiękniejszy z menszczysn"
+		}
+	],
+	"CorrectAnswerId": [
+		4
+	],
+	"CorrectObject": null,
+	"DisableVideo": false
+}
+}

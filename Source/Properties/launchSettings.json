@@ -1,0 +1,11 @@
+﻿{
+  "profiles": {
+    "Game": {
+      "commandName": "Executable",
+      "workingDirectory": "D:/FLAX ENGINE/MenskiTest",
+      "executablePath": "C:/Platformy/Flax_1.10/Binaries/Editor/Win64/Development/FlaxEditor.exe",
+      "commandLineArgs": "-project \"D:/FLAX ENGINE/MenskiTest\"",
+      "nativeDebugging": false
+    }
+  }
+}

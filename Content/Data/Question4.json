@@ -1,0 +1,33 @@
+{
+	"ID": "2f645c194ae0bc38acc5bc8a443c3176",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 4,
+	"Question": "Jak ma na imię Billy Herrington?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Billy"
+		},
+		{
+			"Id": 2,
+			"Answer": "William"
+		},
+		{
+			"Id": 3,
+			"Answer": "Bob"
+		},
+		{
+			"Id": 4,
+			"Answer": "Przemysław"
+		}
+	],
+	"CorrectAnswerId": [
+		2
+	],
+	"CorrectObject": null,
+	"DisableVideo": false
+}
+}

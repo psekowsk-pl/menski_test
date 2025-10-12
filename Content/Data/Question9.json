@@ -1,0 +1,14 @@
+{
+	"ID": "19dad67540a1ece81f887ba9bd67e549",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 9,
+	"Question": "Znajdź swoją drugą połówkę.",
+	"QuestionType": 2,
+	"Answers": [],
+	"CorrectAnswerId": [],
+	"CorrectObject": null,
+	"DisableVideo": false
+}
+}

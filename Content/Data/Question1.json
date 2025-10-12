@@ -1,0 +1,33 @@
+{
+	"ID": "26e9c39d4f1bb949c9c674b6658b8727",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 1,
+	"Question": "Wskaż polską grę:",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Der Hexer"
+		},
+		{
+			"Id": 2,
+			"Answer": "Gothiczek"
+		},
+		{
+			"Id": 3,
+			"Answer": "Dark Souls"
+		},
+		{
+			"Id": 4,
+			"Answer": "Yakuza"
+		}
+	],
+	"CorrectAnswerId": [
+		2
+	],
+	"CorrectObject": null,
+	"DisableVideo": false
+}
+}

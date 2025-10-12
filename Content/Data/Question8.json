@@ -1,0 +1,35 @@
+{
+	"ID": "478e9f194baee47d34fffba3d2fa5242",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 8,
+	"Question": "Jaki jest największy dar od Billiego Herringtona?",
+	"QuestionType": 1,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Klaps w dupcie"
+		},
+		{
+			"Id": 2,
+			"Answer": "Jego żona"
+		},
+		{
+			"Id": 3,
+			"Answer": "Cudowne ciało"
+		},
+		{
+			"Id": 4,
+			"Answer": "Wspaniały głos"
+		}
+	],
+	"CorrectAnswerId": [
+		1,
+		3,
+		4
+	],
+	"CorrectObject": null,
+	"DisableVideo": false
+}
+}

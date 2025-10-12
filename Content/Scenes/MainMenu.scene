@@ -1,0 +1,202 @@
+{
+	"ID": "74a68a984824b4510d12589f199ad68f",
+	"TypeName": "FlaxEngine.SceneAsset",
+	"EngineBuild": 6705,
+	"Data": [
+		{
+			"ID": "74a68a984824b4510d12589f199ad68f",
+			"TypeName": "FlaxEngine.Scene",
+			"LightmapSettings": {
+				"IndirectLightingIntensity": 1.0,
+				"GlobalObjectsScale": 1.0,
+				"ChartsPadding": 3,
+				"AtlasSize": 1024,
+				"BounceCount": 1,
+				"CompressLightmaps": true,
+				"UseGeometryWithNoMaterials": true,
+				"Quality": 100
+			}
+		},
+		{
+			"ID": "ecb0836847605358d9f8c98357036eb2",
+			"TypeName": "Game.MenuScript",
+			"ParentID": "74a68a984824b4510d12589f199ad68f",
+			"V": {
+	"MainMenu": "b1ff0c6045b7a6bcf08e16998e32d73e",
+	"LeaveButton": "ccd29cef4575556f5cba58a3c7b6e461",
+	"StartButton": "5d096d424094f060817f93847ebc12bd",
+	"QuizScene": "ebe081f944aa7778da1f6eb7c33086ba"
+}
+		},
+		{
+			"ID": "28553d634087c67c711ebd96080482aa",
+			"TypeName": "FlaxEngine.EmptyActor",
+			"ParentID": "74a68a984824b4510d12589f199ad68f",
+			"Name": "Visuals"
+		},
+		{
+			"ID": "bc81376747666609b0974580a21519a1",
+			"TypeName": "FlaxEngine.Sky",
+			"ParentID": "28553d634087c67c711ebd96080482aa",
+			"Name": "Sky",
+			"Transform": {
+				"Translation": {
+					"X": -69.65292358398438,
+					"Y": 124.01800537109375,
+					"Z": 35.34806823730469
+				}
+			},
+			"Sun": "deecf0894777293a4f478dadacf2a6f8",
+			"SunPower": 10.0
+		},
+		{
+			"ID": "da5e1c454a56377517d41686ebb0348f",
+			"TypeName": "FlaxEngine.EnvironmentProbe",
+			"ParentID": "28553d634087c67c711ebd96080482aa",
+			"Name": "Environment Probe",
+			"Transform": {
+				"Translation": {
+					"X": 0.0,
+					"Y": 249.3258056640625,
+					"Z": 0.0
+				}
+			},
+			"ProbeID": "1e1fb3a7447c1265b15967b480549d98"
+		},
+		{
+			"ID": "deecf0894777293a4f478dadacf2a6f8",
+			"TypeName": "FlaxEngine.DirectionalLight",
+			"ParentID": "28553d634087c67c711ebd96080482aa",
+			"Name": "Directional Light",
+			"Transform": {
+				"Translation": {
+					"X": -1.6893305778503418,
+					"Y": 267.7931823730469,
+					"Z": 0.0
+				},
+				"Orientation": {
+					"X": 0.5176515579223633,
+					"Y": 0.0833025798201561,
+					"Z": 0.06534233689308167,
+					"W": 0.8490158915519714
+				}
+			},
+			"Color": {
+				"R": 1.0,
+				"G": 0.9770245552062988,
+				"B": 0.8860000371932983,
+				"A": 1.0
+			}
+		},
+		{
+			"ID": "eb18e84d41670d6314174b89a1d5ffea",
+			"TypeName": "FlaxEngine.SkyLight",
+			"ParentID": "28553d634087c67c711ebd96080482aa",
+			"Name": "SkyLight",
+			"Transform": {
+				"Translation": {
+					"X": 0.0,
+					"Y": 150.0,
+					"Z": 0.0
+				}
+			},
+			"BakedProbe": "1c0e10484ff57d402275289550564b9f",
+			"Mode": 0
+		},
+		{
+			"ID": "5b6778c74645729db92434b92ebd8411",
+			"TypeName": "FlaxEngine.Camera",
+			"ParentID": "74a68a984824b4510d12589f199ad68f",
+			"Name": "Camera",
+			"Far": 500.0
+		},
+		{
+			"ID": "58b9c1314a32fe4b3bb4d187f6a7e9ed",
+			"TypeName": "FlaxEngine.AudioSource",
+			"ParentID": "74a68a984824b4510d12589f199ad68f",
+			"Name": "AudioSource",
+			"Clip": "57b8106f458a6d29719314a62df39a3d",
+			"Volume": 0.5,
+			"Loop": true,
+			"PlayOnStart": true
+		},
+		{
+			"ID": "b1ff0c6045b7a6bcf08e16998e32d73e",
+			"PrefabID": "9d1ec01249072030410d10b35dafdc0d",
+			"PrefabObjectID": "ea989d7d45107043e40b74967a6e73cd",
+			"ParentID": "74a68a984824b4510d12589f199ad68f",
+			"Name": "Menu",
+			"V": {}
+		},
+		{
+			"ID": "679eb7e04d6b788ce5b56bbadcb736bb",
+			"PrefabID": "9d1ec01249072030410d10b35dafdc0d",
+			"PrefabObjectID": "62e87cfa48cb59097323d6a9c11a4e2d",
+			"ParentID": "b1ff0c6045b7a6bcf08e16998e32d73e",
+			"Data": {
+	"ResolutionCurve": {},
+	"DpiCurve": {}
+}
+		},
+		{
+			"ID": "3a5d991d42db070b1b99a590a95a83e5",
+			"PrefabID": "9d1ec01249072030410d10b35dafdc0d",
+			"PrefabObjectID": "bf0814914b2d6adf9e692ba484e7aee4",
+			"ParentID": "679eb7e04d6b788ce5b56bbadcb736bb",
+			"Transform": {
+				"Translation": {
+					"X": -320.0,
+					"Y": -50.0,
+					"Z": 0.0
+				}
+			},
+			"Data": {
+	"Brush": {
+		"$type": "FlaxEngine.GUI.TextureBrush, FlaxEngine.CSharp"
+	}
+}
+		},
+		{
+			"ID": "5d096d424094f060817f93847ebc12bd",
+			"PrefabID": "9d1ec01249072030410d10b35dafdc0d",
+			"PrefabObjectID": "393361b94d85107c10e038a9847f0137",
+			"ParentID": "679eb7e04d6b788ce5b56bbadcb736bb",
+			"Transform": {
+				"Translation": {
+					"X": 267.0,
+					"Y": 713.0,
+					"Z": 5.780498042035065e-12
+				}
+			},
+			"Data": {}
+		},
+		{
+			"ID": "ccd29cef4575556f5cba58a3c7b6e461",
+			"PrefabID": "9d1ec01249072030410d10b35dafdc0d",
+			"PrefabObjectID": "2593312f45b9d6727d2be59d447b0b74",
+			"ParentID": "679eb7e04d6b788ce5b56bbadcb736bb",
+			"Transform": {
+				"Translation": {
+					"X": 697.5,
+					"Y": 913.0,
+					"Z": 6.9396090436602e-12
+				}
+			},
+			"Data": {}
+		},
+		{
+			"ID": "693a7c5a40b29fb9c162fa950df301f5",
+			"PrefabID": "9d1ec01249072030410d10b35dafdc0d",
+			"PrefabObjectID": "a09b45744bafffe328bae1a2c7395b66",
+			"ParentID": "679eb7e04d6b788ce5b56bbadcb736bb",
+			"Data": {
+	"Brush": {
+		"$type": "FlaxEngine.GUI.TextureBrush, FlaxEngine.CSharp"
+	},
+	"BackgroundBrush": {
+		"$type": "FlaxEngine.GUI.TextureBrush, FlaxEngine.CSharp"
+	}
+}
+		}
+	]
+}
