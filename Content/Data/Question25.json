@@ -1,0 +1,34 @@
+{
+	"ID": "16d550f0448f38074407af99d39c5698",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 25,
+	"Question": "Przed wyruszeniem w drogę należy?",
+	"QuestionType": 1,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Dać klapsa koledze."
+		},
+		{
+			"Id": 2,
+			"Answer": "Zebrać drużynę."
+		},
+		{
+			"Id": 3,
+			"Answer": "Zebrać drużynę pięknych menszczysn."
+		},
+		{
+			"Id": 4,
+			"Answer": "Zebrać sprzęt."
+		}
+	],
+	"CorrectAnswerId": [
+		1,
+		3
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

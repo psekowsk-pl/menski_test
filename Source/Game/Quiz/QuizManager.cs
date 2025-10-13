@@ -14,6 +14,7 @@ public class QuizManager : Script
     public Prefab NormalQuestionPrefab { get; set; }
     public Prefab NormalMultiSelectQuestionPrefab { get; set; }
     public Prefab BoyPrefab { get; set; }
+    public Prefab AssClickerPrefab { get; set; }
     public Prefab MenskoscPlusPrefab { get; set; }
     public Prefab MenskoscMinusPrefab { get; set; }
     public Prefab ResultsPrefab { get; set; }
@@ -81,6 +82,10 @@ public class QuizManager : Script
                 break;
             case QuestionType.Boy:
                 CurrentQuestion = new BoyMovement(BoyPrefab, CurrentQuestionData);
+                CurrentQuestion.OnStart();
+                break;
+            case QuestionType.Clicker:
+                CurrentQuestion = new AssClicker(AssClickerPrefab, CurrentQuestionData);
                 CurrentQuestion.OnStart();
                 break;
             default:

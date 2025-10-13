@@ -65,14 +65,14 @@ public class BoyMovement : Question
 
     private void ActivatePienknyMenszczysna()
     {
-        if (this.Boy_Left.Position.X > Screen.Size.X / 2 && !this.PienknyMenszczysna.IsActive)
+        if (this.Boy_Left.Position.X > this.MikuMiku.Position.X / 2 && !this.PienknyMenszczysna.IsActive)
         {
             this.PienknyMenszczysna.IsActive = true;
             this.AudioSource.Play();
         }
     }
 
-    public void CheckPosition()
+    private void CheckPosition()
     {
         if (this.Boy_Left.Position.X <= this.PienknyMenszczysna.Position.X && this.PienknyMenszczysna.IsActive)
         {
@@ -84,6 +84,4 @@ public class BoyMovement : Question
             FinishQuestion();
         }
     }
-
-
 }

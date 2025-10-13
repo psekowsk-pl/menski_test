@@ -1,0 +1,31 @@
+{
+	"ID": "3f1d3b244e4cae544b673f89652a6bfc",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 20,
+	"Question": "Wskaż pienknego menszczysne:",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Sasha Grey"
+		},
+		{
+			"Id": 2,
+			"Answer": "Margharet Thatcher"
+		},
+		{
+			"Id": 3,
+			"Answer": "Taylor Swift"
+		},
+		{
+			"Id": 4,
+			"Answer": "Zendaya"
+		}
+	],
+	"CorrectAnswerId": [],
+	"CorrectObject": true,
+	"DisableVideo": false
+}
+}

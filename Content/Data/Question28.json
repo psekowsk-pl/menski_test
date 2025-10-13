@@ -1,0 +1,33 @@
+{
+	"ID": "584a7719448c01ef88d50481b4eee02a",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 28,
+	"Question": "Co się stanie, kiedy Wrzód spotka wujaszka?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Zbiją pionę."
+		},
+		{
+			"Id": 2,
+			"Answer": "Świeć Panie nad jego duszą, Wrzód nie miał szans z potężnym wujaszkiem (wujaszkami)."
+		},
+		{
+			"Id": 3,
+			"Answer": "Wrzód zacznie wkurwiać wujaszka."
+		},
+		{
+			"Id": 4,
+			"Answer": "Miną się, nie zwracając na siebie uwagi."
+		}
+	],
+	"CorrectAnswerId": [
+		2
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

@@ -13,7 +13,7 @@
 		},
 		{
 			"Id": 2,
-			"Answer": "Jego żona"
+			"Answer": "Nic"
 		},
 		{
 			"Id": 3,
@@ -29,7 +29,7 @@
 		3,
 		4
 	],
-	"CorrectObject": null,
+	"CorrectObject": false,
 	"DisableVideo": false
 }
 }

@@ -1,0 +1,14 @@
+{
+	"ID": "ad8a7e6945179c102206739bae08af3a",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 19,
+	"Question": "Daj 69 klapsów tej soczytej dupci. Masz 10 sekund:",
+	"QuestionType": 3,
+	"Answers": [],
+	"CorrectAnswerId": [],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

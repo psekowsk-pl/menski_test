@@ -30,7 +30,7 @@
 		3,
 		4
 	],
-	"CorrectObject": null,
+	"CorrectObject": false,
 	"DisableVideo": false
 }
 }

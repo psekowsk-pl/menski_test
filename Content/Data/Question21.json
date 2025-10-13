@@ -1,0 +1,33 @@
+{
+	"ID": "868bf83d475fa8e2c6d13a9747356235",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 21,
+	"Question": "Jakich zbrodni, dokonał Gomez w starym obozie?",
+	"QuestionType": 1,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Dawał zbyt małe racje żywnościowe"
+		},
+		{
+			"Id": 2,
+			"Answer": "Jeździł po pijaku i potrącał kopaczy"
+		},
+		{
+			"Id": 3,
+			"Answer": "Nie płacił podatków"
+		},
+		{
+			"Id": 4,
+			"Answer": "Bił kobiety"
+		}
+	],
+	"CorrectAnswerId": [
+		2
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

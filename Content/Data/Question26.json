@@ -1,0 +1,33 @@
+{
+	"ID": "a8b8bc5b4975a0098aebe7a6aad862d4",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 26,
+	"Question": "Jakie wspaniałe przygody, czekają w grach z serii Gothic?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Zaniedbane kapliczki."
+		},
+		{
+			"Id": 2,
+			"Answer": "Rozwikłanie tajemnicy Śniącego."
+		},
+		{
+			"Id": 3,
+			"Answer": "Pokonanie 4 smoków."
+		},
+		{
+			"Id": 4,
+			"Answer": "Zlecenia Xardasa."
+		}
+	],
+	"CorrectAnswerId": [
+		1
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

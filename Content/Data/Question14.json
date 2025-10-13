@@ -1,0 +1,33 @@
+{
+	"ID": "6d8b758242fe6808fa40f2b00a48a9aa",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 14,
+	"Question": "W jaki sposób można zaimponować kobiecie?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Bukietem kwiatów"
+		},
+		{
+			"Id": 2,
+			"Answer": "Należy przyprowadzić ładnego pieska/kotka"
+		},
+		{
+			"Id": 3,
+			"Answer": "Rzut karłem"
+		},
+		{
+			"Id": 4,
+			"Answer": "Romantyczną kolacją"
+		}
+	],
+	"CorrectAnswerId": [
+		3
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

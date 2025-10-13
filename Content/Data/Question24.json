@@ -1,0 +1,33 @@
+{
+	"ID": "bd5a18a84b29d88852ba1caae812f24b",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 24,
+	"Question": "Ile należy grać dziennie w Gothiczka?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Gra jest stara i drewniana, nie warto marnować swojego czasu na to coś."
+		},
+		{
+			"Id": 2,
+			"Answer": "Maksymalnie 2 godziny dziennie, aż do ukończenia gry."
+		},
+		{
+			"Id": 3,
+			"Answer": "4 godziny w dni powszednie i 6 godzin na weekend."
+		},
+		{
+			"Id": 4,
+			"Answer": "Tak."
+		}
+	],
+	"CorrectAnswerId": [
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

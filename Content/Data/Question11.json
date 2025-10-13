@@ -1,0 +1,33 @@
+{
+	"ID": "654fc14e43261207f6933884f7bdacaa",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 11,
+	"Question": "W jaki sposób Ricardo uratował w bohaterskim stylu małego krasnala, podczas katastrofy lotniczej?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Podał mu spadochron."
+		},
+		{
+			"Id": 2,
+			"Answer": "Kazał schować się pod siedzeniem."
+		},
+		{
+			"Id": 3,
+			"Answer": "Schował go do swoich gaci, obok jego potężnego kutasa."
+		},
+		{
+			"Id": 4,
+			"Answer": "Schował go w luku bagażowym."
+		}
+	],
+	"CorrectAnswerId": [
+		3
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

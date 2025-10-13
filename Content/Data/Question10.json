@@ -27,7 +27,7 @@
 	"CorrectAnswerId": [
 		1
 	],
-	"CorrectObject": null,
+	"CorrectObject": false,
 	"DisableVideo": false
 }
 }

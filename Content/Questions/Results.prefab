@@ -409,6 +409,140 @@
 		"ParentID": "d056d7744bdd8fe2d1228b9aec5c02ff",
 		"Name": "Ostroznie",
 		"Clip": "e110d6be45ae5641647809baa8cf174d"
+	},
+	{
+		"ID": "4bdd746f4f3b8c9c455252931a3e641e",
+		"TypeName": "FlaxEngine.AudioSource",
+		"ParentID": "d056d7744bdd8fe2d1228b9aec5c02ff",
+		"Name": "ResultsBackgroundMusic",
+		"Clip": "4854a3684f771fc76ccaeca7cc208d6d",
+		"Volume": 0.20000000298023224
+	},
+	{
+		"ID": "f6579ae34282023419df298ebd78f9e4",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "d056d7744bdd8fe2d1228b9aec5c02ff",
+		"Name": "Ending",
+		"Transform": {
+			"Translation": {
+				"X": 238.0,
+				"Y": 328.5,
+				"Z": 0.0
+			}
+		},
+		"Control": "FlaxEngine.GUI.Button",
+		"Data": {
+	"BackgroundColorHighlighted": {
+		"R": 0.0,
+		"G": 0.64705884,
+		"B": 0.0,
+		"A": 1.0
+	},
+	"BackgroundColorSelected": {
+		"R": 0.0,
+		"G": 0.47843137,
+		"B": 0.8,
+		"A": 1.0
+	},
+	"HasBorder": true,
+	"BorderThickness": 20.0,
+	"BorderColor": {
+		"R": 0.0,
+		"G": 0.4,
+		"B": 0.0,
+		"A": 1.0
+	},
+	"BorderColorHighlighted": {
+		"R": 0.0,
+		"G": 0.4,
+		"B": 0.0,
+		"A": 1.0
+	},
+	"BorderColorSelected": {
+		"R": 0.10980392,
+		"G": 0.5921569,
+		"B": 0.91764706,
+		"A": 1.0
+	},
+	"Text": "> ZAKOŃCZENIE <",
+	"CaseOption": 1,
+	"Bold": true,
+	"Italic": false,
+	"TextColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"TextColorHighlighted": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"HorizontalAlignment": 1,
+	"VerticalAlignment": 1,
+	"Wrapping": 0,
+	"BaseLinesGapScale": 1.0,
+	"Font": {
+		"Font": "4508d98f4aa1f0bd59362b81d47e38f4",
+		"Size": 40.0
+	},
+	"Material": null,
+	"Margin": {
+		"Left": 30.0,
+		"Right": 30.0,
+		"Top": 30.0,
+		"Bottom": 30.0
+	},
+	"ClipText": false,
+	"AutoWidth": true,
+	"AutoHeight": true,
+	"AutoFitText": false,
+	"AutoFitTextRange": {
+		"X": 0.1,
+		"Y": 100.0
+	},
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"AnchorMax": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Offsets": {
+		"Left": 188.0,
+		"Right": 524.0,
+		"Top": 298.5,
+		"Bottom": 123.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.0,
+		"G": 0.64705884,
+		"B": 0.0,
+		"A": 1.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": true,
+	"AutoFocus": true
+}
 	}
 ]
 }

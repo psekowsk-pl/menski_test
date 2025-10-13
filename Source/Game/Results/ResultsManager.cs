@@ -14,6 +14,7 @@ public class ResultsManager : Script
     private AudioSource BigPP { get; set; }
     private AudioSource EnormousPP { get; set; }
     private AudioSource BECAREFULWITHTHAT { get; set; }
+    private AudioSource BackgroundMusic { get; set; }
 
     private int CurrentScore = 0;
     public float CurrentScoreFloat = 0;
@@ -38,6 +39,8 @@ public class ResultsManager : Script
         this.BigPP = this.PrefabManage.FindActor<AudioSource>("69cm");
         this.EnormousPP = this.PrefabManage.FindActor<AudioSource>("3m");
         this.BECAREFULWITHTHAT = this.PrefabManage.FindActor<AudioSource>("Ostroznie");
+        this.BackgroundMusic = this.PrefabManage.FindActor<AudioSource>("ResultsBackgroundMusic");
+        this.BackgroundMusic.Play();
         this.MenskiProgressBar.Minimum = 0;
         this.MenskiProgressBar.Value = 0;
         SetScoreLabel();
