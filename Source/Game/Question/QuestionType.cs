@@ -5,5 +5,7 @@ public enum QuestionType
     NormalMultiselect = 1,
     Boy = 2,
     Clicker = 3,
-    Custom
+    Wardrobe = 4,
+    Patriot = 5,
+    FindMushrooms = 6
 }

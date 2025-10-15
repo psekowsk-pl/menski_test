@@ -1,0 +1,14 @@
+{
+	"ID": "3b2c2ad849a150c8e2870cad1febb57f",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 39,
+	"Question": "Wybierz odpowiednią odzież:",
+	"QuestionType": 4,
+	"Answers": [],
+	"CorrectAnswerId": [],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

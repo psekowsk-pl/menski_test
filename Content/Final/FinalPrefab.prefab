@@ -1,0 +1,1015 @@
+{
+	"ID": "e5b4daa24230c10455f90f8537aecc7f",
+	"TypeName": "FlaxEngine.Prefab",
+	"EngineBuild": 6705,
+	"Data": [
+	{
+		"ID": "d37961ba45d8b6cf516b2584e69c709f",
+		"TypeName": "FlaxEngine.UICanvas",
+		"Name": "Final",
+		"V": {}
+	},
+	{
+		"ID": "5182e8dd41e5b592e5361ea034f06d12",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "d37961ba45d8b6cf516b2584e69c709f",
+		"Name": "Canvas Scalar",
+		"Control": "FlaxEngine.GUI.CanvasScaler",
+		"Data": {
+	"ResolutionCurve": {
+		"Keyframes": [
+			{
+				"Time": 0.0,
+				"Value": 0.0
+			},
+			{
+				"Time": 480.0,
+				"Value": 0.444
+			},
+			{
+				"Time": 720.0,
+				"Value": 0.666
+			},
+			{
+				"Time": 1080.0,
+				"Value": 1.0
+			},
+			{
+				"Time": 8640.0,
+				"Value": 8.0
+			}
+		]
+	},
+	"DpiCurve": {
+		"Keyframes": [
+			{
+				"Time": 1.0,
+				"Value": 1.0
+			},
+			{
+				"Time": 96.0,
+				"Value": 1.0
+			},
+			{
+				"Time": 200.0,
+				"Value": 2.0
+			},
+			{
+				"Time": 400.0,
+				"Value": 4.0
+			}
+		]
+	},
+	"Scaling": 2,
+	"ScaleFactor": 1.0,
+	"PhysicalUnit": 3,
+	"PhysicalUnitSize": 1.0,
+	"ResolutionMode": 0,
+	"ResolutionMin": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"ResolutionMax": {
+		"X": 7680.0,
+		"Y": 4320.0
+	},
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"AnchorMax": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Offsets": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": 0.0,
+		"Bottom": 0.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.0,
+		"G": 0.0,
+		"B": 0.0,
+		"A": 0.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": true,
+	"AutoFocus": false
+}
+	},
+	{
+		"ID": "ff46e84c4337899e60446ba01b7e1047",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "5182e8dd41e5b592e5361ea034f06d12",
+		"Name": "Judgement",
+		"Transform": {
+			"Translation": {
+				"X": -650.0,
+				"Y": 42.5,
+				"Z": 0.0
+			}
+		},
+		"Control": "FlaxEngine.GUI.Label",
+		"Data": {
+	"Text": "test",
+	"CaseOption": 0,
+	"Bold": false,
+	"Italic": false,
+	"TextColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 0.0
+	},
+	"TextColorHighlighted": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"HorizontalAlignment": 1,
+	"VerticalAlignment": 1,
+	"Wrapping": 1,
+	"BaseLinesGapScale": 1.0,
+	"Font": {
+		"Font": "4508d98f4aa1f0bd59362b81d47e38f4",
+		"Size": 48.0
+	},
+	"Material": null,
+	"Margin": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": 0.0,
+		"Bottom": 0.0
+	},
+	"ClipText": false,
+	"AutoWidth": false,
+	"AutoHeight": true,
+	"AutoFitText": false,
+	"AutoFitTextRange": {
+		"X": 0.1,
+		"Y": 100.0
+	},
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.5,
+		"Y": 0.0
+	},
+	"AnchorMax": {
+		"X": 0.5,
+		"Y": 0.0
+	},
+	"Offsets": {
+		"Left": -700.0,
+		"Right": 1400.0,
+		"Top": 42.5,
+		"Bottom": 75.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.0,
+		"G": 0.0,
+		"B": 0.0,
+		"A": 0.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": true,
+	"AutoFocus": false
+}
+	},
+	{
+		"ID": "c592f19a4f52f5703d6247bf0bc808ec",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "5182e8dd41e5b592e5361ea034f06d12",
+		"Name": "Judgement2",
+		"Transform": {
+			"Translation": {
+				"X": -650.0,
+				"Y": 232.5,
+				"Z": 0.0
+			}
+		},
+		"Control": "FlaxEngine.GUI.Label",
+		"Data": {
+	"Text": "test",
+	"CaseOption": 0,
+	"Bold": false,
+	"Italic": false,
+	"TextColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 0.0
+	},
+	"TextColorHighlighted": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"HorizontalAlignment": 1,
+	"VerticalAlignment": 1,
+	"Wrapping": 1,
+	"BaseLinesGapScale": 1.0,
+	"Font": {
+		"Font": "4508d98f4aa1f0bd59362b81d47e38f4",
+		"Size": 48.0
+	},
+	"Material": null,
+	"Margin": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": 0.0,
+		"Bottom": 0.0
+	},
+	"ClipText": false,
+	"AutoWidth": false,
+	"AutoHeight": true,
+	"AutoFitText": false,
+	"AutoFitTextRange": {
+		"X": 0.1,
+		"Y": 100.0
+	},
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.5,
+		"Y": 0.0
+	},
+	"AnchorMax": {
+		"X": 0.5,
+		"Y": 0.0
+	},
+	"Offsets": {
+		"Left": -700.0,
+		"Right": 1400.0,
+		"Top": 232.5,
+		"Bottom": 75.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.0,
+		"G": 0.0,
+		"B": 0.0,
+		"A": 0.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": true,
+	"AutoFocus": false
+}
+	},
+	{
+		"ID": "85ee5a41426217f282f06b8c7d59a406",
+		"TypeName": "FlaxEngine.SceneAnimationPlayer",
+		"ParentID": "5182e8dd41e5b592e5361ea034f06d12",
+		"Name": "FinalTextAnimation",
+		"Animation": "d7c67e914fbbd9042e969b861c33ceff",
+		"PlayOnStart": true,
+		"UsePrefabObjects": true
+	},
+	{
+		"ID": "ffb2152e4f596ef2b6f3558e79763719",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "5182e8dd41e5b592e5361ea034f06d12",
+		"IsActive": false,
+		"Name": "VeryLowVideoControl",
+		"Transform": {
+			"Translation": {
+				"X": -450.0,
+				"Y": -95.0,
+				"Z": 0.0
+			}
+		},
+		"Control": "FlaxEngine.GUI.Image",
+		"Data": {
+	"Brush": {
+		"$type": "FlaxEngine.GUI.VideoBrush, FlaxEngine.CSharp",
+		"Player": "d97ff5e0438aef601026c5879094dc9f",
+		"Filter": 1
+	},
+	"Margin": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": 0.0,
+		"Bottom": 0.0
+	},
+	"Color": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"MouseOverColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"DisabledTint": {
+		"R": 0.5019608,
+		"G": 0.5019608,
+		"B": 0.5019608,
+		"A": 1.0
+	},
+	"KeepAspectRatio": true,
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"AnchorMax": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Offsets": {
+		"Left": -500.0,
+		"Right": 1000.0,
+		"Top": -125.0,
+		"Bottom": 550.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.0,
+		"G": 0.0,
+		"B": 0.0,
+		"A": 0.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": false,
+	"AutoFocus": false
+}
+	},
+	{
+		"ID": "d97ff5e0438aef601026c5879094dc9f",
+		"TypeName": "FlaxEngine.VideoPlayer",
+		"ParentID": "ffb2152e4f596ef2b6f3558e79763719",
+		"Name": "VeryLowPlayer",
+		"Transform": {
+			"Translation": {
+				"X": -460.0,
+				"Y": -415.0,
+				"Z": 0.0
+			}
+		},
+		"Url": "Content/Video/warhammer-furry.mp4",
+		"AudioVolume": 0.10000000149011612
+	},
+	{
+		"ID": "8d1846d646692d1c43d75d8abd875a99",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "5182e8dd41e5b592e5361ea034f06d12",
+		"IsActive": false,
+		"Name": "LowVideoControl",
+		"Transform": {
+			"Translation": {
+				"X": -450.0,
+				"Y": -95.0,
+				"Z": 0.0
+			}
+		},
+		"Control": "FlaxEngine.GUI.Image",
+		"Data": {
+	"Brush": {
+		"$type": "FlaxEngine.GUI.VideoBrush, FlaxEngine.CSharp",
+		"Player": "4fdbeb92424d15fe8a1d59a66b4e438b",
+		"Filter": 1
+	},
+	"Margin": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": 0.0,
+		"Bottom": 0.0
+	},
+	"Color": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"MouseOverColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"DisabledTint": {
+		"R": 0.5019608,
+		"G": 0.5019608,
+		"B": 0.5019608,
+		"A": 1.0
+	},
+	"KeepAspectRatio": true,
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"AnchorMax": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Offsets": {
+		"Left": -500.0,
+		"Right": 1000.0,
+		"Top": -125.0,
+		"Bottom": 550.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.0,
+		"G": 0.0,
+		"B": 0.0,
+		"A": 0.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": false,
+	"AutoFocus": false
+}
+	},
+	{
+		"ID": "4fdbeb92424d15fe8a1d59a66b4e438b",
+		"TypeName": "FlaxEngine.VideoPlayer",
+		"ParentID": "8d1846d646692d1c43d75d8abd875a99",
+		"Name": "LowPlayer",
+		"Transform": {
+			"Translation": {
+				"X": -460.0,
+				"Y": -415.0,
+				"Z": 0.0
+			}
+		},
+		"Url": "Content/Video/Gomez-idzie-po-ciebie.mp4",
+		"AudioVolume": 0.10000000149011612
+	},
+	{
+		"ID": "40fde63044a6ba0cabf4ffa2a83d2c43",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "5182e8dd41e5b592e5361ea034f06d12",
+		"IsActive": false,
+		"Name": "AvgVideoControl",
+		"Transform": {
+			"Translation": {
+				"X": -450.0,
+				"Y": -95.0,
+				"Z": 0.0
+			}
+		},
+		"Control": "FlaxEngine.GUI.Image",
+		"Data": {
+	"Brush": {
+		"$type": "FlaxEngine.GUI.VideoBrush, FlaxEngine.CSharp",
+		"Player": "8564a4a94d0b905a9585ed9c7cc201aa",
+		"Filter": 1
+	},
+	"Margin": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": 0.0,
+		"Bottom": 0.0
+	},
+	"Color": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"MouseOverColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"DisabledTint": {
+		"R": 0.5019608,
+		"G": 0.5019608,
+		"B": 0.5019608,
+		"A": 1.0
+	},
+	"KeepAspectRatio": true,
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"AnchorMax": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Offsets": {
+		"Left": -500.0,
+		"Right": 1000.0,
+		"Top": -125.0,
+		"Bottom": 550.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.0,
+		"G": 0.0,
+		"B": 0.0,
+		"A": 0.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": false,
+	"AutoFocus": false
+}
+	},
+	{
+		"ID": "8564a4a94d0b905a9585ed9c7cc201aa",
+		"TypeName": "FlaxEngine.VideoPlayer",
+		"ParentID": "40fde63044a6ba0cabf4ffa2a83d2c43",
+		"Name": "AvgPlayer",
+		"Transform": {
+			"Translation": {
+				"X": -460.0,
+				"Y": -415.0,
+				"Z": 0.0
+			}
+		},
+		"Url": "Content/Video/Jak-nie-dolaczyc-do-obozu.mp4",
+		"AudioVolume": 0.10000000149011612
+	},
+	{
+		"ID": "39c155444b71e1a855c3f08bfe63540a",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "5182e8dd41e5b592e5361ea034f06d12",
+		"IsActive": false,
+		"Name": "BigVideoControl",
+		"Transform": {
+			"Translation": {
+				"X": -450.0,
+				"Y": -95.0,
+				"Z": 0.0
+			}
+		},
+		"Control": "FlaxEngine.GUI.Image",
+		"Data": {
+	"Brush": {
+		"$type": "FlaxEngine.GUI.VideoBrush, FlaxEngine.CSharp",
+		"Player": "da1b872a41e7d212d1cd96923d4b236b",
+		"Filter": 1
+	},
+	"Margin": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": 0.0,
+		"Bottom": 0.0
+	},
+	"Color": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"MouseOverColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"DisabledTint": {
+		"R": 0.5019608,
+		"G": 0.5019608,
+		"B": 0.5019608,
+		"A": 1.0
+	},
+	"KeepAspectRatio": true,
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"AnchorMax": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Offsets": {
+		"Left": -500.0,
+		"Right": 1000.0,
+		"Top": -125.0,
+		"Bottom": 550.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.0,
+		"G": 0.0,
+		"B": 0.0,
+		"A": 0.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": false,
+	"AutoFocus": false
+}
+	},
+	{
+		"ID": "da1b872a41e7d212d1cd96923d4b236b",
+		"TypeName": "FlaxEngine.VideoPlayer",
+		"ParentID": "39c155444b71e1a855c3f08bfe63540a",
+		"Name": "BigPlayer",
+		"Transform": {
+			"Translation": {
+				"X": -460.0,
+				"Y": -415.0,
+				"Z": 0.0
+			}
+		},
+		"Url": "Content/Video/wrzud_nie_mial_szans.mp4",
+		"AudioVolume": 0.10000000149011612
+	},
+	{
+		"ID": "5c4b5b794cbc8debad93d18406a999e6",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "5182e8dd41e5b592e5361ea034f06d12",
+		"IsActive": false,
+		"Name": "AlmostVideoControl",
+		"Transform": {
+			"Translation": {
+				"X": -450.0,
+				"Y": -95.0,
+				"Z": 0.0
+			}
+		},
+		"Control": "FlaxEngine.GUI.Image",
+		"Data": {
+	"Brush": {
+		"$type": "FlaxEngine.GUI.VideoBrush, FlaxEngine.CSharp",
+		"Player": "bf1d76f44d36108e2638359cf87dc7d1",
+		"Filter": 1
+	},
+	"Margin": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": 0.0,
+		"Bottom": 0.0
+	},
+	"Color": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"MouseOverColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"DisabledTint": {
+		"R": 0.5019608,
+		"G": 0.5019608,
+		"B": 0.5019608,
+		"A": 1.0
+	},
+	"KeepAspectRatio": true,
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"AnchorMax": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Offsets": {
+		"Left": -500.0,
+		"Right": 1000.0,
+		"Top": -125.0,
+		"Bottom": 550.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.0,
+		"G": 0.0,
+		"B": 0.0,
+		"A": 0.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": false,
+	"AutoFocus": false
+}
+	},
+	{
+		"ID": "bf1d76f44d36108e2638359cf87dc7d1",
+		"TypeName": "FlaxEngine.VideoPlayer",
+		"ParentID": "5c4b5b794cbc8debad93d18406a999e6",
+		"Name": "AlmostPlayer",
+		"Transform": {
+			"Translation": {
+				"X": -460.0,
+				"Y": -415.0,
+				"Z": 0.0
+			}
+		},
+		"Url": "Content/Video/shrek_miku.mp4",
+		"AudioVolume": 0.10000000149011612
+	},
+	{
+		"ID": "161872d74f5ea846b46d428ac67d859d",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "5182e8dd41e5b592e5361ea034f06d12",
+		"IsActive": false,
+		"Name": "CertifiedManVideoControl",
+		"Transform": {
+			"Translation": {
+				"X": -450.0,
+				"Y": -95.0,
+				"Z": 0.0
+			}
+		},
+		"Control": "FlaxEngine.GUI.Image",
+		"Data": {
+	"Brush": {
+		"$type": "FlaxEngine.GUI.VideoBrush, FlaxEngine.CSharp",
+		"Player": "4726218549ce7257c36d788b3850b03d",
+		"Filter": 1
+	},
+	"Margin": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": 0.0,
+		"Bottom": 0.0
+	},
+	"Color": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"MouseOverColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"DisabledTint": {
+		"R": 0.5019608,
+		"G": 0.5019608,
+		"B": 0.5019608,
+		"A": 1.0
+	},
+	"KeepAspectRatio": true,
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"AnchorMax": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Offsets": {
+		"Left": -500.0,
+		"Right": 1000.0,
+		"Top": -125.0,
+		"Bottom": 550.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.0,
+		"G": 0.0,
+		"B": 0.0,
+		"A": 0.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": false,
+	"AutoFocus": false
+}
+	},
+	{
+		"ID": "4726218549ce7257c36d788b3850b03d",
+		"TypeName": "FlaxEngine.VideoPlayer",
+		"ParentID": "161872d74f5ea846b46d428ac67d859d",
+		"Name": "CertifiedManPlayer",
+		"Transform": {
+			"Translation": {
+				"X": -460.0,
+				"Y": -415.0,
+				"Z": 0.0
+			}
+		},
+		"Url": "Content/Video/menska-sielanka.mp4",
+		"AudioVolume": 0.10000000149011612
+	},
+	{
+		"ID": "b1238ad6449ef533252263a5e1f1af74",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "5182e8dd41e5b592e5361ea034f06d12",
+		"Name": "PressEsc",
+		"Transform": {
+			"Translation": {
+				"X": -580.0,
+				"Y": -37.5,
+				"Z": 0.0
+			}
+		},
+		"Control": "FlaxEngine.GUI.Label",
+		"Data": {
+	"Text": "Naciśnij ESC, aby wrócić do menu głównego",
+	"CaseOption": 0,
+	"Bold": false,
+	"Italic": false,
+	"TextColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 0.0
+	},
+	"TextColorHighlighted": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 0.0
+	},
+	"HorizontalAlignment": 1,
+	"VerticalAlignment": 1,
+	"Wrapping": 0,
+	"BaseLinesGapScale": 1.0,
+	"Font": {
+		"Font": "4508d98f4aa1f0bd59362b81d47e38f4",
+		"Size": 48.0
+	},
+	"Material": null,
+	"Margin": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": 0.0,
+		"Bottom": 0.0
+	},
+	"ClipText": false,
+	"AutoWidth": true,
+	"AutoHeight": true,
+	"AutoFitText": false,
+	"AutoFitTextRange": {
+		"X": 0.1,
+		"Y": 100.0
+	},
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.5,
+		"Y": 1.0
+	},
+	"AnchorMax": {
+		"X": 0.5,
+		"Y": 1.0
+	},
+	"Offsets": {
+		"Left": -630.0,
+		"Right": 1260.0,
+		"Top": -97.5,
+		"Bottom": 75.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.0,
+		"G": 0.0,
+		"B": 0.0,
+		"A": 0.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": true,
+	"AutoFocus": false
+}
+	}
+]
+}

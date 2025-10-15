@@ -9,19 +9,19 @@
 	"Answers": [
 		{
 			"Id": 1,
-			"Answer": "Zaniedbane kapliczki."
+			"Answer": "Zaniedbane kapliczki"
 		},
 		{
 			"Id": 2,
-			"Answer": "Rozwikłanie tajemnicy Śniącego."
+			"Answer": "Rozwikłanie tajemnicy Śniącego"
 		},
 		{
 			"Id": 3,
-			"Answer": "Pokonanie 4 smoków."
+			"Answer": "Pokonanie 4 smoków"
 		},
 		{
 			"Id": 4,
-			"Answer": "Zlecenia Xardasa."
+			"Answer": "Zlecenia Xardasa"
 		}
 	],
 	"CorrectAnswerId": [

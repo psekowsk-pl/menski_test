@@ -316,7 +316,7 @@
 		"Transform": {
 			"Translation": {
 				"X": -4.5,
-				"Y": 12.5,
+				"Y": 112.5,
 				"Z": 0.0
 			}
 		},
@@ -374,7 +374,7 @@
 	"Offsets": {
 		"Left": -54.5,
 		"Right": 109.0,
-		"Top": 12.5,
+		"Top": 112.5,
 		"Bottom": 75.0
 	},
 	"Scale": {
@@ -635,22 +635,7 @@
 				"Z": 0.0
 			}
 		},
-		"Clip": "1ad5e83641d8f1247887d799519809b3",
-		"Volume": 0.8999999761581421
-	},
-	{
-		"ID": "727fa6a34f3d6b4f3b55edb20fe387b9",
-		"TypeName": "FlaxEngine.AudioSource",
-		"ParentID": "a4dd9cc14753c4e864614f965062e1d1",
-		"Name": "Spank2",
-		"Transform": {
-			"Translation": {
-				"X": 810.0,
-				"Y": 340.0,
-				"Z": 0.0
-			}
-		},
-		"Clip": "58f63b0c4364e5952906eaa92866342b",
+		"Clip": "4ba1b9be4898432437fccbb27212e034",
 		"Volume": 0.8999999761581421
 	},
 	{
@@ -680,7 +665,7 @@
 				"Z": 0.0
 			}
 		},
-		"Clip": "0f8515ec4b9c8bd2e03ecc9c0742b256",
+		"Clip": "ce654e1c48957fc627fba7ac54ed5535",
 		"Volume": 0.8999999761581421
 	},
 	{
@@ -691,7 +676,7 @@
 		"Transform": {
 			"Translation": {
 				"X": -204.0,
-				"Y": 782.5,
+				"Y": 781.2528076171875,
 				"Z": 0.0
 			}
 		},
@@ -749,7 +734,7 @@
 	"Offsets": {
 		"Left": -254.0,
 		"Right": 508.0,
-		"Top": 782.5,
+		"Top": 781.2528,
 		"Bottom": 75.0
 	},
 	"Scale": {
@@ -784,14 +769,14 @@
 		"Name": "TimeRemaining",
 		"Transform": {
 			"Translation": {
-				"X": 50.0,
-				"Y": 250.0,
+				"X": 39.5,
+				"Y": 222.5,
 				"Z": 0.0
 			}
 		},
 		"Control": "FlaxEngine.GUI.Label",
 		"Data": {
-	"Text": "",
+	"Text": "t",
 	"CaseOption": 0,
 	"Bold": false,
 	"Italic": false,
@@ -841,10 +826,10 @@
 		"Y": 0.0
 	},
 	"Offsets": {
-		"Left": 0.0,
-		"Right": 0.0,
-		"Top": 250.0,
-		"Bottom": 0.0
+		"Left": -10.5,
+		"Right": 21.0,
+		"Top": 222.5,
+		"Bottom": 75.0
 	},
 	"Scale": {
 		"X": 1.0,
@@ -869,6 +854,132 @@
 	"Enabled": true,
 	"Visible": true,
 	"AutoFocus": false
+}
+	},
+	{
+		"ID": "d4a173314a31fc65e6b58d81d03d879e",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "a4dd9cc14753c4e864614f965062e1d1",
+		"Name": "Pacifist",
+		"Transform": {
+			"Translation": {
+				"X": -375.5,
+				"Y": 892.5,
+				"Z": 0.0
+			}
+		},
+		"Control": "FlaxEngine.GUI.Button",
+		"Data": {
+	"BackgroundColorHighlighted": {
+		"R": 0.32941177,
+		"G": 0.32941177,
+		"B": 0.36078432,
+		"A": 1.0
+	},
+	"BackgroundColorSelected": {
+		"R": 0.8,
+		"G": 0.022031022,
+		"B": 0.0,
+		"A": 1.0
+	},
+	"HasBorder": true,
+	"BorderThickness": 20.0,
+	"BorderColor": {
+		"R": 0.32941177,
+		"G": 0.32941177,
+		"B": 0.36078432,
+		"A": 1.0
+	},
+	"BorderColorHighlighted": {
+		"R": 0.41568628,
+		"G": 0.41568628,
+		"B": 0.45882353,
+		"A": 1.0
+	},
+	"BorderColorSelected": {
+		"R": 0.68333334,
+		"G": 0.016748274,
+		"B": 0.0,
+		"A": 1.0
+	},
+	"Text": "Brzydzę się przemocą",
+	"CaseOption": 1,
+	"Bold": true,
+	"Italic": false,
+	"TextColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"TextColorHighlighted": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"HorizontalAlignment": 1,
+	"VerticalAlignment": 1,
+	"Wrapping": 0,
+	"BaseLinesGapScale": 1.0,
+	"Font": {
+		"Font": "4508d98f4aa1f0bd59362b81d47e38f4",
+		"Size": 48.0
+	},
+	"Material": null,
+	"Margin": {
+		"Left": 30.0,
+		"Right": 30.0,
+		"Top": 20.0,
+		"Bottom": 20.0
+	},
+	"ClipText": false,
+	"AutoWidth": true,
+	"AutoHeight": true,
+	"AutoFitText": false,
+	"AutoFitTextRange": {
+		"X": 0.1,
+		"Y": 100.0
+	},
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.5,
+		"Y": 0.0
+	},
+	"AnchorMax": {
+		"X": 0.5,
+		"Y": 0.0
+	},
+	"Offsets": {
+		"Left": -425.5,
+		"Right": 851.0,
+		"Top": 892.5,
+		"Bottom": 115.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.24705882,
+		"G": 0.24705882,
+		"B": 0.27450982,
+		"A": 1.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": true,
+	"AutoFocus": true
 }
 	}
 ]

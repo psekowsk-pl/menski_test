@@ -4,24 +4,24 @@
 	"EngineBuild": 6705,
 	"Data": {
 	"Id": 11,
-	"Question": "W jaki sposób Ricardo uratował w bohaterskim stylu małego krasnala, podczas katastrofy lotniczej?",
+	"Question": "Co zrobił Ricardo, aby uratować małego krasnala, podczas katastrofy lotniczej?",
 	"QuestionType": 0,
 	"Answers": [
 		{
 			"Id": 1,
-			"Answer": "Podał mu spadochron."
+			"Answer": "Podał mu spadochron"
 		},
 		{
 			"Id": 2,
-			"Answer": "Kazał schować się pod siedzeniem."
+			"Answer": "Kazał schować się pod siedzeniem"
 		},
 		{
 			"Id": 3,
-			"Answer": "Schował go do swoich gaci, obok jego potężnego kutasa."
+			"Answer": "Schował go do swoich gaci, obok jego dorodnego piekielnika"
 		},
 		{
 			"Id": 4,
-			"Answer": "Schował go w luku bagażowym."
+			"Answer": "Schował go w luku bagażowym"
 		}
 	],
 	"CorrectAnswerId": [

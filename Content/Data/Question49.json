@@ -1,0 +1,33 @@
+{
+	"ID": "fbdb4a1a46b536efa9c1219724d7add7",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 49,
+	"Question": "Aby przejść do ostatniego pytania, musisz zapłacić Myto.",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Proszę, oto 50 sztuk złota"
+		},
+		{
+			"Id": 2,
+			"Answer": "Proszę, oto 100 sztuk złota"
+		},
+		{
+			"Id": 3,
+			"Answer": "Zaraz Ci wpierdolę i tyle będzie"
+		},
+		{
+			"Id": 4,
+			"Answer": "Pienkni menszczyźni nie biorą daniny od innych pienknych menszczysn"
+		}
+	],
+	"CorrectAnswerId": [
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

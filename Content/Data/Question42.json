@@ -1,0 +1,33 @@
+{
+	"ID": "a0e0e97f4e372ec5114975a76209d4c3",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 42,
+	"Question": "Jakie jest motto pienknych menszczysn?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Ass we can"
+		},
+		{
+			"Id": 2,
+			"Answer": "Menszczyźni do boju!"
+		},
+		{
+			"Id": 3,
+			"Answer": "Anal"
+		},
+		{
+			"Id": 4,
+			"Answer": "Ma Pan pienknego piekielnika"
+		}
+	],
+	"CorrectAnswerId": [
+		1
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

@@ -1,0 +1,33 @@
+{
+	"ID": "3a9262334cfc187583478faaac5dc576",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 1,
+	"Question": "Który bóg jest lepszy: Innos, czy Beliar?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Innos jest bogiem sprawiedliwości, więc on"
+		},
+		{
+			"Id": 2,
+			"Answer": "Jebać te dwie cioty,  TYLKO ADANOS"
+		},
+		{
+			"Id": 3,
+			"Answer": "Beliar daje nam możliwość zaklęcia Szponu Beliara, więc on"
+		},
+		{
+			"Id": 4,
+			"Answer": "Jestem ateistą"
+		}
+	],
+	"CorrectAnswerId": [
+		2
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

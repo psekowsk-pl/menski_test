@@ -5,96 +5,110 @@ namespace Game;
 
 public class AssClicker : Question
 {
-    public AssClicker(Prefab prefab, QuestionData questionData) : base(prefab, questionData)
-    {
-        this.Prefab = prefab;
-    }
-
     private UIControl Ass { get; set; }
     private UIControl AssClappedLabel { get; set; }
     private UIControl TimeRemainingLabel { get; set; }
+    private UIControl Pacifist { get; set; }
     private AudioSource Spank1 { get; set; }
-    private AudioSource Spank2 { get; set; }
     private AudioSource Ostroznie { get; set; }
-    private AudioSource Win {  get; set; }
+    private AudioSource Win { get; set; }
+
+    public AssClicker(Prefab prefab, QuestionData questionData) : base(prefab, questionData)
+    {
+        Ass = PrefabManage.FindActor<UIControl>("Dupcia");
+        Ass.Get<Button>().ButtonClicked += AssClicked;
+        Ass.Get<Button>().ButtonClicked += StartTimer;
+        AssClappedLabel = PrefabManage.FindActor<UIControl>("AssClapped");
+        AssClappedLabel.Get<Label>().Text = $"Liczba klapsów: {Clicker}";
+        TimeRemaining = TimeLimit;
+        TimeRemainingLabel = PrefabManage.FindActor<UIControl>("TimeRemaining");
+        TimeRemainingLabel.Get<Label>().Text = $"Pozostało: {Mathf.CeilToInt(TimeRemaining)}";
+        Spank1 = PrefabManage.FindActor<AudioSource>("Spank1");
+        Ostroznie = PrefabManage.FindActor<AudioSource>("Ostroznie");
+        Win = PrefabManage.FindActor<AudioSource>("Win");
+        Pacifist = PrefabManage.FindActor<UIControl>("Pacifist");
+        Pacifist.Get<Button>().ButtonClicked += FinishQuestion;
+    }
 
     private int Clicker = 0;
     private float TimeLimit = 10f;
     private float TimeRemaining;
     private bool IsRunning = false;
-
-    public override void OnStart()
-    {
-        // Load Prefab
-        this.Ass = this.PrefabManage.FindActor<UIControl>("Dupcia");
-        this.Ass.Get<Button>().ButtonClicked += AssClicked;
-        this.Ass.Get<Button>().ButtonClicked += StartTimer;
-        this.AssClappedLabel = this.PrefabManage.FindActor<UIControl>("AssClapped");
-        this.AssClappedLabel.Get<Label>().Text = $"Liczba klapsów: {this.Clicker}";
-        this.TimeRemainingLabel = this.PrefabManage.FindActor<UIControl>("TimeRemaining");
-        this.TimeRemainingLabel.Get<Label>().Text = $"Pozostało: {Mathf.CeilToInt(this.TimeRemaining)}";
-        this.Spank1 = this.PrefabManage.FindActor<AudioSource>("Spank1");
-        this.Spank2 = this.PrefabManage.FindActor<AudioSource>("Spank2");
-        this.Ostroznie = this.PrefabManage.FindActor<AudioSource>("Ostroznie");
-        this.Win = this.PrefabManage.FindActor<AudioSource>("Win");
-    }
+    private bool WasPlayingWin = false;
 
     public override void OnUpdate()
     {
-        if (this.IsRunning)
+        if (IsRunning)
         {
             CountTime();
         }
+
+        WinDelay();
     }
 
     private void AssClicked(Button button)
     {
-        this.Clicker++;
-        this.Spank2.Play();
-        this.AssClappedLabel.Get<Label>().Text = $"Liczba klapsów: {this.Clicker}";
-        switch (this.Clicker)
+        Clicker++;
+        Spank1.Play();
+        AssClappedLabel.Get<Label>().Text = $"Liczba klapsów: {Clicker}";
+        switch (Clicker)
         {
             case 25:
-                this.Spank1.Play();
+                Ostroznie.Play();
                 break;
-            case 45:
-                this.Win.Play();
-                break;
-            case 58:
-                this.Ostroznie.Play();
+            case 50:
+                Ostroznie.Play();
                 break;
             case 69:
-                IsAnswerCorrect = true;
-                FinishQuestion();
+                Spank1.Stop();
+                StopTimer();
+                Ass.Get<Button>().ButtonClicked -= AssClicked;
+                Win.Play();
+                CorrectAnswer();
                 break;
         }
     }
 
     private void StartTimer(Button button)
     {
-        this.TimeRemaining = this.TimeLimit;
-        this.IsRunning = true;
-        this.Ass.Get<Button>().ButtonClicked -= StartTimer;
+        TimeRemaining = TimeLimit;
+        IsRunning = true;
+        Ass.Get<Button>().ButtonClicked -= StartTimer;
+        Pacifist.IsActive = false;
     }
 
     private void CountTime()
     {
-        if (!this.IsRunning)
+        if (!IsRunning)
             return;
 
-        this.TimeRemaining -= Time.DeltaTime;
-        this.TimeRemainingLabel.Get<Label>().Text = $"Pozostało: {Mathf.CeilToInt(this.TimeRemaining)}";
+        TimeRemaining -= Time.DeltaTime;
+        TimeRemainingLabel.Get<Label>().Text = $"Pozostało: {Mathf.CeilToInt(TimeRemaining)}";
 
-        if (this.TimeRemaining <= 0f)
+        if (TimeRemaining <= 0f)
         {
-            this.IsRunning = false;
+            StopTimer();
             OnTimerEnd();
         }
+    }
+
+    private void WinDelay()
+    {
+        if (WasPlayingWin && !Win.IsActuallyPlaying)
+        {
+            OnTimerEnd();
+        }
+
+        WasPlayingWin = Win.IsActuallyPlaying;
+    }
+
+    private void StopTimer()
+    {
+        IsRunning = false;
     }
 
     private void OnTimerEnd()
     {
         FinishQuestion();
-        DestroyPrefab();
     }
 }

@@ -1,0 +1,33 @@
+{
+	"ID": "411a5e2c4c45fd15cc61b9a13f626762",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 47,
+	"Question": "Czy istnieje ktoś taki jak Keanu Shrek?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Nie, nie istnieje i na pewno nie chce Ciebie skrzywdzić"
+		},
+		{
+			"Id": 2,
+			"Answer": "Oczywiście, że istnieje"
+		},
+		{
+			"Id": 3,
+			"Answer": "To jest jakaś durna przeróbka"
+		},
+		{
+			"Id": 4,
+			"Answer": "Istnieje ktoś taki, ale jest to Keanu Reeves z gry Cyberpunk"
+		}
+	],
+	"CorrectAnswerId": [
+		2
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

@@ -7,19 +7,6 @@ public class BoyMovement : Question
 {
     public BoyMovement(Prefab prefab, QuestionData questionData) : base(prefab, questionData)
     {
-        this.Prefab = prefab;
-    }
-
-    public float Speed = 300f;
-    private UIControl Boy_Left { get; set; }
-    private UIControl Boy_Right { get; set; }
-    private UIControl MikuMiku { get; set; }
-    private UIControl PienknyMenszczysna { get; set; }
-    private AudioSource AudioSource { get; set; }
-
-    public override void OnStart()
-    {
-        // Load Prefab
         this.Boy_Left = this.PrefabManage.FindActor<UIControl>("Boy_Left");
         this.Boy_Right = this.PrefabManage.FindActor<UIControl>("Boy_Right");
         this.AudioSource = this.PrefabManage.FindActor<AudioSource>("AudioSource");
@@ -29,6 +16,13 @@ public class BoyMovement : Question
         this.Boy_Left.Get<Image>().Visible = true;
         this.Boy_Right.Get<Image>().Visible = false;
     }
+
+    public float Speed = 300f;
+    private UIControl Boy_Left { get; set; }
+    private UIControl Boy_Right { get; set; }
+    private UIControl MikuMiku { get; set; }
+    private UIControl PienknyMenszczysna { get; set; }
+    private AudioSource AudioSource { get; set; }
 
     public override void OnUpdate()
     {

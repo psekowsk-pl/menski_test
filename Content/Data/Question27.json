@@ -9,19 +9,19 @@
 	"Answers": [
 		{
 			"Id": 1,
-			"Answer": "Akrobatyka."
+			"Answer": "Akrobatyka"
 		},
 		{
 			"Id": 2,
-			"Answer": "Otwieranie zamków."
+			"Answer": "Otwieranie zamków"
 		},
 		{
 			"Id": 3,
-			"Answer": "Umiejętność rozwiązywania wszystkich napotkanych problemów."
+			"Answer": "Umiejętność rozwiązywania wszystkich napotkanych problemów"
 		},
 		{
 			"Id": 4,
-			"Answer": "Siekanie cebulki."
+			"Answer": "Siekanie cebulki"
 		}
 	],
 	"CorrectAnswerId": [

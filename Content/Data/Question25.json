@@ -9,19 +9,19 @@
 	"Answers": [
 		{
 			"Id": 1,
-			"Answer": "Dać klapsa koledze."
+			"Answer": "Dać klapsa koledze"
 		},
 		{
 			"Id": 2,
-			"Answer": "Zebrać drużynę."
+			"Answer": "Zebrać drużynę"
 		},
 		{
 			"Id": 3,
-			"Answer": "Zebrać drużynę pięknych menszczysn."
+			"Answer": "Zebrać drużynę pięknych menszczysn"
 		},
 		{
 			"Id": 4,
-			"Answer": "Zebrać sprzęt."
+			"Answer": "Zebrać sprzęt"
 		}
 	],
 	"CorrectAnswerId": [

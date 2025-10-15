@@ -22,6 +22,11 @@
 			"TypeName": "Game.MenuScript",
 			"ParentID": "74a68a984824b4510d12589f199ad68f",
 			"V": {
+	"Textures": [
+		"9ee2cc5f4316c27361acbbb456c1614f",
+		"0755af89472b79a2b58f078343ef1019",
+		"335aa87c42789834b104b8871ce3cf5a"
+	],
 	"MainMenu": "b1ff0c6045b7a6bcf08e16998e32d73e",
 	"LeaveButton": "ccd29cef4575556f5cba58a3c7b6e461",
 	"StartButton": "5d096d424094f060817f93847ebc12bd",
@@ -145,8 +150,8 @@
 			"ParentID": "679eb7e04d6b788ce5b56bbadcb736bb",
 			"Transform": {
 				"Translation": {
-					"X": -320.0,
-					"Y": -50.0,
+					"X": -1280.0,
+					"Y": -590.0,
 					"Z": 0.0
 				}
 			},
@@ -163,8 +168,8 @@
 			"ParentID": "679eb7e04d6b788ce5b56bbadcb736bb",
 			"Transform": {
 				"Translation": {
-					"X": 267.0,
-					"Y": 713.0,
+					"X": -693.0,
+					"Y": -367.0,
 					"Z": 5.780498042035065e-12
 				}
 			},
@@ -177,8 +182,8 @@
 			"ParentID": "679eb7e04d6b788ce5b56bbadcb736bb",
 			"Transform": {
 				"Translation": {
-					"X": 697.5,
-					"Y": 913.0,
+					"X": -262.5,
+					"Y": -167.0,
 					"Z": 6.9396090436602e-12
 				}
 			},
@@ -193,6 +198,17 @@
 	"Brush": {
 		"$type": "FlaxEngine.GUI.TextureBrush, FlaxEngine.CSharp"
 	},
+	"BackgroundBrush": {
+		"$type": "FlaxEngine.GUI.TextureBrush, FlaxEngine.CSharp"
+	}
+}
+		},
+		{
+			"ID": "8acd83fa41fd1041ee715492008965d8",
+			"PrefabID": "9d1ec01249072030410d10b35dafdc0d",
+			"PrefabObjectID": "2f5a7e4c42728ffb072992841a0cb278",
+			"ParentID": "679eb7e04d6b788ce5b56bbadcb736bb",
+			"Data": {
 	"BackgroundBrush": {
 		"$type": "FlaxEngine.GUI.TextureBrush, FlaxEngine.CSharp"
 	}

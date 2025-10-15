@@ -7,6 +7,7 @@ namespace Game;
 public class QuizManager : Script
 {
     public SceneReference MainMenuScene { get; set; }
+    public Texture[] Textures { get; set; }
     public List<JsonAsset> QuestionData { get; set; }
     public UICanvas VideoBackground {  get; set; }
     public VideoPlayer VideoPlayer { get; set; }
@@ -15,22 +16,39 @@ public class QuizManager : Script
     public Prefab NormalMultiSelectQuestionPrefab { get; set; }
     public Prefab BoyPrefab { get; set; }
     public Prefab AssClickerPrefab { get; set; }
+    public Prefab WardrobePrefab { get; set; }
+    public Prefab PatriotPrefab { get; set; }
+    public Prefab GrzybobraniePrefab { get; set; }
     public Prefab MenskoscPlusPrefab { get; set; }
     public Prefab MenskoscMinusPrefab { get; set; }
     public Prefab ResultsPrefab { get; set; }
+    public Prefab CertificatePrefab { get; set; }
+    public Prefab FinalPrefab { get; set; }
     private Question CurrentQuestion { get; set; }
     private MenskoscPlus MenskoscPlus { get; set; }
     private ResultsManager ResultsManager { get; set; }
+    private FinalManager FinalManager { get; set; }
+    private CertificateManager CertificateManager { get; set; }
 
     public int Score;
-    private int MaxScore = 50;
+    private int MaxScore;
     private int CurrentQuestionId = 0;
     private QuestionData CurrentQuestionData;
 
     public override void OnStart()
     {
+        foreach (var texture in Textures)
+        {
+            if (!texture.IsLoaded)
+            {
+                texture.WaitForLoaded();
+            }
+        }
+
         Score = 0;
+        MaxScore = QuestionData.Count;
         CurrentQuestionData = QuestionData.First().Instance as QuestionData;
+        CurrentQuestionData.Id = CurrentQuestionId + 1;
         LoadQuestionObject();
     }
 
@@ -57,10 +75,35 @@ public class QuizManager : Script
         if (ResultsManager != null)
         {
             ResultsManager.OnUpdate();
+            if (ResultsManager.ShowFinal)
+            {
+                ShowFinal();
+            }
+        }
+
+        if (CertificateManager != null)
+        {
+            if (CertificateManager.GotCertificate)
+            {
+                CertificateManager = null;
+                FinalManager = new(FinalPrefab, Score);
+            }
+        }
+
+        if (FinalManager != null)
+        {
+            FinalManager.OnUpdate();
+            if (FinalManager.TestIsDone)
+            {
+                EndTest();
+            }
         }
 
         if (Input.GetKeyUp(KeyboardKeys.Escape))
-            Level.ChangeSceneAsync(MainMenuScene);
+        {
+            EndTest();
+        }
+            
     }
 
     private void LoadQuestionObject()
@@ -82,11 +125,18 @@ public class QuizManager : Script
                 break;
             case QuestionType.Boy:
                 CurrentQuestion = new BoyMovement(BoyPrefab, CurrentQuestionData);
-                CurrentQuestion.OnStart();
                 break;
             case QuestionType.Clicker:
                 CurrentQuestion = new AssClicker(AssClickerPrefab, CurrentQuestionData);
-                CurrentQuestion.OnStart();
+                break;
+            case QuestionType.Wardrobe:
+                CurrentQuestion = new WardrobeManager(WardrobePrefab, CurrentQuestionData);
+                break;
+            case QuestionType.Patriot:
+                CurrentQuestion = new PatriotManager(PatriotPrefab, CurrentQuestionData);
+                break;
+            case QuestionType.FindMushrooms:
+                CurrentQuestion = new GrzybobranieManagement(GrzybobraniePrefab, CurrentQuestionData);
                 break;
             default:
                 Debug.Log($"Pytanie nr. {CurrentQuestionData.Id} nie zostało załadowane.");
@@ -96,17 +146,19 @@ public class QuizManager : Script
 
     private void CheckQuestionState()
     {
-        if (CurrentQuestion.IsFinished && CurrentQuestion.IsAnswerCorrect)
+        if (CurrentQuestion.IsFinished)
         {
+            if (CurrentQuestion.IsAnswerCorrect)
+            {
+                AddScore();
+                ShowManlyness();
+            }
+            else
+            {
+                ShowNoManlyness();
+            }
+
             CurrentQuestion = null;
-            AddScore();
-            ShowManlyness();
-            LoadNextQuestion();
-        }
-        else if (CurrentQuestion.IsFinished && !CurrentQuestion.IsAnswerCorrect)
-        {
-            CurrentQuestion = null;
-            ShowNoManlyness();
             LoadNextQuestion();
         }
     }
@@ -117,6 +169,7 @@ public class QuizManager : Script
         {
             CurrentQuestionId++;
             CurrentQuestionData = QuestionData[CurrentQuestionId].Instance as QuestionData;
+            CurrentQuestionData.Id = CurrentQuestionId + 1;
             LoadQuestionObject();
         }
         else
@@ -156,11 +209,30 @@ public class QuizManager : Script
 
     private void ShowResults()
     {
-        this.AudioSource.Stop();
+        AudioSource.Stop();
         if (ResultsManager == null)
         {
             ResultsManager = new(ResultsPrefab, Score, MaxScore);
-            ResultsManager.OnStart();
         }
+    }
+
+    private void ShowFinal()
+    {
+        Destroy(VideoBackground);
+        Destroy(AudioSource);
+        ResultsManager = null;
+        if (Score == 50)
+        {
+            CertificateManager = new(CertificatePrefab);
+        }
+        else
+        {
+            FinalManager = new(FinalPrefab, Score);
+        }
+    }
+
+    private void EndTest()
+    {
+        Level.ChangeSceneAsync(MainMenuScene);
     }
 }

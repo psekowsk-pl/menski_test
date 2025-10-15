@@ -220,8 +220,8 @@
 		"Name": "Start_Button",
 		"Transform": {
 			"Translation": {
-				"X": -625.0,
-				"Y": -324.5,
+				"X": -643.0,
+				"Y": -307.0,
 				"Z": 5.780498042035065e-12
 			},
 			"Orientation": {
@@ -318,10 +318,10 @@
 		"Y": 1.0
 	},
 	"Offsets": {
-		"Left": -675.0,
-		"Right": 1350.0,
-		"Top": -384.5,
-		"Bottom": 169.0
+		"Left": -693.0,
+		"Right": 1386.0,
+		"Top": -367.0,
+		"Bottom": 134.0
 	},
 	"Scale": {
 		"X": 1.0,
@@ -355,8 +355,8 @@
 		"Name": "Leave_Button",
 		"Transform": {
 			"Translation": {
-				"X": -226.0,
-				"Y": -124.5,
+				"X": -212.5,
+				"Y": -107.0,
 				"Z": 6.9396090436602e-12
 			},
 			"Orientation": {
@@ -453,10 +453,10 @@
 		"Y": 1.0
 	},
 	"Offsets": {
-		"Left": -276.0,
-		"Right": 552.0,
-		"Top": -184.5,
-		"Bottom": 169.0
+		"Left": -262.5,
+		"Right": 525.0,
+		"Top": -167.0,
+		"Bottom": 134.0
 	},
 	"Scale": {
 		"X": 1.0,
