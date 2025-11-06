@@ -1,0 +1,33 @@
+{
+	"ID": "b93334244094262551a8908bf294b22b",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 23,
+	"Question": "Co się wydarzyło na farmie Berengara?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Chłopi uciekli"
+		},
+		{
+			"Id": 2,
+			"Answer": "Była męska sielanka i bitwa 2 samców"
+		},
+		{
+			"Id": 3,
+			"Answer": "Nic"
+		},
+		{
+			"Id": 4,
+			"Answer": "Panował tam groźny utopiec"
+		}
+	],
+	"CorrectAnswerId": [
+		2
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

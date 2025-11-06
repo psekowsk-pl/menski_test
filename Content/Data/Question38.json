@@ -1,0 +1,34 @@
+{
+	"ID": "146371cb4117b3bd2432e88c9382fa4e",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 38,
+	"Question": "W jakich miejscach, pienkny menszczysna, może się wyciszyć i zrelaksować?",
+	"QuestionType": 1,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "W parku"
+		},
+		{
+			"Id": 2,
+			"Answer": "We wspólnej męskiej szatni"
+		},
+		{
+			"Id": 3,
+			"Answer": "W swoim własnym pokoju"
+		},
+		{
+			"Id": 4,
+			"Answer": "W mieszkaniu kolegi"
+		}
+	],
+	"CorrectAnswerId": [
+		2,
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

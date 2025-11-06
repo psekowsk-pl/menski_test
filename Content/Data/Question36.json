@@ -1,0 +1,33 @@
+{
+	"ID": "0c49f36043d4a6244e0400b4b5054d8f",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 36,
+	"Question": "Jak można spędzić wieczór ze swoimi przystojnymi kolegami?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Należy obejrzyć Shreka, zajadając się domową pizzą. Ostrożnie z granatami!"
+		},
+		{
+			"Id": 2,
+			"Answer": "0.7l na dwóch, 1l na trzech, 1.5l na czterech, itd."
+		},
+		{
+			"Id": 3,
+			"Answer": "Nie mam takich kolegów :("
+		},
+		{
+			"Id": 4,
+			"Answer": "Wystarczy wspólna gra na komputerku"
+		}
+	],
+	"CorrectAnswerId": [
+		1
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

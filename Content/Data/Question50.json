@@ -1,0 +1,14 @@
+{
+	"ID": "4a0fb9c647865c987914f0ba59660fb5",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 50,
+	"Question": "Znajdź wszystkie piekielniki",
+	"QuestionType": 6,
+	"Answers": [],
+	"CorrectAnswerId": [],
+	"CorrectObject": false,
+	"DisableVideo": true
+}
+}

@@ -1,0 +1,33 @@
+{
+	"ID": "d4839723491da94f153ab8a54b15731a",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 27,
+	"Question": "Jaka jest najpotężniejsza, a zarazem najcenniejsza umiejętność nabyta przez Beziego?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Akrobatyka"
+		},
+		{
+			"Id": 2,
+			"Answer": "Otwieranie zamków"
+		},
+		{
+			"Id": 3,
+			"Answer": "Umiejętność rozwiązywania wszystkich napotkanych problemów"
+		},
+		{
+			"Id": 4,
+			"Answer": "Siekanie cebulki"
+		}
+	],
+	"CorrectAnswerId": [
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

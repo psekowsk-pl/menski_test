@@ -1,0 +1,34 @@
+{
+	"ID": "fefc77864d26d609ba3598908fa928b6",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 12,
+	"Question": "Wskaż wszystkie bronie, które są w posiadaniu przez Ricardo:",
+	"QuestionType": 1,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Nóż"
+		},
+		{
+			"Id": 2,
+			"Answer": "Majtki w stylu amerykańskim"
+		},
+		{
+			"Id": 3,
+			"Answer": "Dupsko"
+		},
+		{
+			"Id": 4,
+			"Answer": "Karabin M4"
+		}
+	],
+	"CorrectAnswerId": [
+		2,
+		3
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

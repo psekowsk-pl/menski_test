@@ -1,0 +1,35 @@
+{
+	"ID": "7deeefef4cb02005de52e4bf060f33b8",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 16,
+	"Question": "Czy istnieje Gothic 4?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Tak, nazywa się to ArcaniA"
+		},
+		{
+			"Id": 2,
+			"Answer": "Nie"
+		},
+		{
+			"Id": 3,
+			"Answer": "Nie, nie i nie"
+		},
+		{
+			"Id": 4,
+			"Answer": "No chyba Ciebie pojebało"
+		}
+	],
+	"CorrectAnswerId": [
+		2,
+		3,
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

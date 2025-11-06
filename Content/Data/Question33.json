@@ -1,0 +1,35 @@
+{
+	"ID": "9892c76e4696c09a006433abca9471c9",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 33,
+	"Question": "Dlaczego klapsy są zdrowie dla twojego tyłeczka?",
+	"QuestionType": 1,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "To jest straszna, przemocowa czynność"
+		},
+		{
+			"Id": 2,
+			"Answer": "Mają dużo witaminy AAAAAAAAAAAAAAAAAAAAAAAA"
+		},
+		{
+			"Id": 3,
+			"Answer": "Polepszają ciśnienie krwi w organizmie"
+		},
+		{
+			"Id": 4,
+			"Answer": "Zwiększają poziom testosteronu"
+		}
+	],
+	"CorrectAnswerId": [
+		2,
+		3,
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

@@ -1,0 +1,33 @@
+{
+	"ID": "27e7348f4eddc7cf9b42b8b6e67c68c4",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 34,
+	"Question": "Jak nazywa się zaginiona kaseta VHS Bartosza Walaszka, po której nie zamknąłbyś drzwi?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "KAPITAN BOMBA - Odcinek 139"
+		},
+		{
+			"Id": 2,
+			"Answer": "KAPITAN BOMBA - Live Action"
+		},
+		{
+			"Id": 3,
+			"Answer": "KAPITAN BOMBA - Demokratyczna Unia Państw Astralnych"
+		},
+		{
+			"Id": 4,
+			"Answer": "Pedalski Włamywacz 2"
+		}
+	],
+	"CorrectAnswerId": [
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

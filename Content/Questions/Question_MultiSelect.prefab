@@ -316,7 +316,7 @@
 		"Transform": {
 			"Translation": {
 				"X": -600.0,
-				"Y": 262.5,
+				"Y": 162.5,
 				"Z": 0.0
 			}
 		},
@@ -374,7 +374,7 @@
 	"Offsets": {
 		"Left": -650.0,
 		"Right": 1300.0,
-		"Top": 262.5,
+		"Top": 162.5,
 		"Bottom": 75.0
 	},
 	"Scale": {
@@ -501,7 +501,7 @@
 		"Transform": {
 			"Translation": {
 				"X": -410.0,
-				"Y": 70.0,
+				"Y": 61.0,
 				"Z": 0.0
 			}
 		},
@@ -525,7 +525,7 @@
 	},
 	"HorizontalAlignment": 0,
 	"VerticalAlignment": 1,
-	"Wrapping": 0,
+	"Wrapping": 1,
 	"BaseLinesGapScale": 1.0,
 	"Font": {
 		"Font": "4508d98f4aa1f0bd59362b81d47e38f4",
@@ -540,7 +540,7 @@
 	},
 	"ClipText": false,
 	"AutoWidth": false,
-	"AutoHeight": false,
+	"AutoHeight": true,
 	"AutoFitText": false,
 	"AutoFitTextRange": {
 		"X": 0.1,
@@ -559,8 +559,8 @@
 	"Offsets": {
 		"Left": -460.0,
 		"Right": 400.0,
-		"Top": 40.0,
-		"Bottom": 20.0
+		"Top": 31.0,
+		"Bottom": 38.0
 	},
 	"Scale": {
 		"X": 1.0,
@@ -686,7 +686,7 @@
 		"Transform": {
 			"Translation": {
 				"X": 140.0,
-				"Y": 70.0,
+				"Y": 61.0,
 				"Z": 0.0
 			}
 		},
@@ -710,7 +710,7 @@
 	},
 	"HorizontalAlignment": 0,
 	"VerticalAlignment": 1,
-	"Wrapping": 0,
+	"Wrapping": 1,
 	"BaseLinesGapScale": 1.0,
 	"Font": {
 		"Font": "4508d98f4aa1f0bd59362b81d47e38f4",
@@ -725,7 +725,7 @@
 	},
 	"ClipText": false,
 	"AutoWidth": false,
-	"AutoHeight": false,
+	"AutoHeight": true,
 	"AutoFitText": false,
 	"AutoFitTextRange": {
 		"X": 0.1,
@@ -744,8 +744,8 @@
 	"Offsets": {
 		"Left": 90.0,
 		"Right": 400.0,
-		"Top": 40.0,
-		"Bottom": 20.0
+		"Top": 31.0,
+		"Bottom": 38.0
 	},
 	"Scale": {
 		"X": 1.0,
@@ -871,7 +871,7 @@
 		"Transform": {
 			"Translation": {
 				"X": -410.0,
-				"Y": 270.0,
+				"Y": 261.0,
 				"Z": 0.0
 			}
 		},
@@ -895,7 +895,7 @@
 	},
 	"HorizontalAlignment": 0,
 	"VerticalAlignment": 1,
-	"Wrapping": 0,
+	"Wrapping": 1,
 	"BaseLinesGapScale": 1.0,
 	"Font": {
 		"Font": "4508d98f4aa1f0bd59362b81d47e38f4",
@@ -910,7 +910,7 @@
 	},
 	"ClipText": false,
 	"AutoWidth": false,
-	"AutoHeight": false,
+	"AutoHeight": true,
 	"AutoFitText": false,
 	"AutoFitTextRange": {
 		"X": 0.1,
@@ -929,8 +929,8 @@
 	"Offsets": {
 		"Left": -460.0,
 		"Right": 400.0,
-		"Top": 240.0,
-		"Bottom": 20.0
+		"Top": 231.0,
+		"Bottom": 38.0
 	},
 	"Scale": {
 		"X": 1.0,
@@ -1056,7 +1056,7 @@
 		"Transform": {
 			"Translation": {
 				"X": 145.0,
-				"Y": 270.0,
+				"Y": 261.0,
 				"Z": 0.0
 			}
 		},
@@ -1080,7 +1080,7 @@
 	},
 	"HorizontalAlignment": 0,
 	"VerticalAlignment": 1,
-	"Wrapping": 0,
+	"Wrapping": 1,
 	"BaseLinesGapScale": 1.0,
 	"Font": {
 		"Font": "4508d98f4aa1f0bd59362b81d47e38f4",
@@ -1095,7 +1095,7 @@
 	},
 	"ClipText": false,
 	"AutoWidth": false,
-	"AutoHeight": false,
+	"AutoHeight": true,
 	"AutoFitText": false,
 	"AutoFitTextRange": {
 		"X": 0.1,
@@ -1114,8 +1114,8 @@
 	"Offsets": {
 		"Left": 95.0,
 		"Right": 400.0,
-		"Top": 240.0,
-		"Bottom": 20.0
+		"Top": 231.0,
+		"Bottom": 38.0
 	},
 	"Scale": {
 		"X": 1.0,

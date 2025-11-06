@@ -1,0 +1,33 @@
+{
+	"ID": "84f3a1224a814efd004483bcb56770a4",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 30,
+	"Question": "Jakie jest polskie tłumaczenie gry Der Hexer?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Łowca potworów"
+		},
+		{
+			"Id": 2,
+			"Answer": "Wiedźmin"
+		},
+		{
+			"Id": 3,
+			"Answer": "Der Hexer"
+		},
+		{
+			"Id": 4,
+			"Answer": "Chuj z tą grą, zagrajmy w Gothica"
+		}
+	],
+	"CorrectAnswerId": [
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

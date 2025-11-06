@@ -1,6 +1,4 @@
-﻿using FlaxEngine;
-
-namespace Game;
+﻿namespace Game;
 
 public class QuestionData
 {
@@ -9,7 +7,7 @@ public class QuestionData
     public required QuestionType QuestionType { get; set; }
     public Answers[] Answers { get; set; }
     public int[] CorrectAnswerId { get; set; }
-    public Actor[] CorrectObject { get; set; }
+    public bool CorrectObject { get; set; }
     public bool DisableVideo { get; set; }
 }
 

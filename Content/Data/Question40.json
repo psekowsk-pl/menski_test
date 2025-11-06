@@ -1,0 +1,33 @@
+{
+	"ID": "21cad3af44417cd156cf6493bc76d6af",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 40,
+	"Question": "Dlaczego Gomez nie uwierzył Beziemi, że ma kontakt z Y'Berionem?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Y'Berion chciał, żeby Gomez wpadł w pułapkę"
+		},
+		{
+			"Id": 2,
+			"Answer": "Bezi jest zwykłym, słabym chłopem. Z jakiego powodu Y'Berion miałby z nim rozmawiać?"
+		},
+		{
+			"Id": 3,
+			"Answer": "Y'Berion to ex Gomeza, a on nie chce go już widzieć (Y'Berion miał większego piekielnika)"
+		},
+		{
+			"Id": 4,
+			"Answer": "Gomez chciał tę informację tylko dla siebie i Magnatów"
+		}
+	],
+	"CorrectAnswerId": [
+		3
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

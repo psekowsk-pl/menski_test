@@ -129,7 +129,8 @@
 			}
 		},
 		"Clip": "504446ce4801823528bc20a1f9ed424c",
-		"PlayOnStart": true
+		"PlayOnStart": true,
+		"StartTime": 0.07999999821186066
 	},
 	{
 		"ID": "d8863e4d40da7d926478a6984f183670",

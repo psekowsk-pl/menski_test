@@ -8,7 +8,7 @@
 	"QuestionType": 2,
 	"Answers": [],
 	"CorrectAnswerId": [],
-	"CorrectObject": null,
+	"CorrectObject": false,
 	"DisableVideo": false
 }
 }

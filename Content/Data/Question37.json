@@ -1,0 +1,33 @@
+{
+	"ID": "8a07325a4df741ad9b76e0bf68aa2ef0",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 37,
+	"Question": "Zostałeś właśnie oskarżony o bycie nieszczerym pienknym menszczysnom. Jak udowodnisz swoją niewinność?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Należy przedstawić odpowiednie argumenty na swoją niewinność"
+		},
+		{
+			"Id": 2,
+			"Answer": "Będę się z nim o to wykłócać"
+		},
+		{
+			"Id": 3,
+			"Answer": "Wystarczy dać oskarżycielowi soczystego klapsa"
+		},
+		{
+			"Id": 4,
+			"Answer": "Będę ignorować takie kocopoły"
+		}
+	],
+	"CorrectAnswerId": [
+		3
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

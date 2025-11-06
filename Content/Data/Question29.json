@@ -1,0 +1,14 @@
+{
+	"ID": "cf26991141c81817982b0cbb518f9db5",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 29,
+	"Question": "Wybierz patriotyczną ulotkę:",
+	"QuestionType": 5,
+	"Answers": [],
+	"CorrectAnswerId": [],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

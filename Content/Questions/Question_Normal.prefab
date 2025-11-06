@@ -117,6 +117,136 @@
 }
 	},
 	{
+		"ID": "8cc2d98c405bb96f8948e88a58df7d21",
+		"TypeName": "FlaxEngine.UIControl",
+		"ParentID": "cea86a8d4ad3ad814408e48cc43347b1",
+		"Name": "CorrectObject",
+		"Transform": {
+			"Translation": {
+				"X": 14.652206420898438,
+				"Y": 36.432281494140625,
+				"Z": 0.0
+			}
+		},
+		"Control": "FlaxEngine.GUI.Button",
+		"Data": {
+	"BackgroundColorHighlighted": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"BackgroundColorSelected": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"HasBorder": false,
+	"BorderThickness": 1.0,
+	"BorderColor": {
+		"R": 0.32941177,
+		"G": 0.32941177,
+		"B": 0.36078432,
+		"A": 1.0
+	},
+	"BorderColorHighlighted": {
+		"R": 0.41568628,
+		"G": 0.41568628,
+		"B": 0.45882353,
+		"A": 1.0
+	},
+	"BorderColorSelected": {
+		"R": 0.10980392,
+		"G": 0.5921569,
+		"B": 0.91764706,
+		"A": 1.0
+	},
+	"Text": "",
+	"CaseOption": 0,
+	"Bold": false,
+	"Italic": false,
+	"TextColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"TextColorHighlighted": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"HorizontalAlignment": 1,
+	"VerticalAlignment": 1,
+	"Wrapping": 0,
+	"BaseLinesGapScale": 1.0,
+	"Font": {
+		"Font": "4508d98f4aa1f0bd59362b81d47e38f4",
+		"Size": 9.0
+	},
+	"Material": null,
+	"Margin": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": 0.0,
+		"Bottom": 0.0
+	},
+	"ClipText": false,
+	"AutoWidth": false,
+	"AutoHeight": false,
+	"AutoFitText": false,
+	"AutoFitTextRange": {
+		"X": 0.1,
+		"Y": 100.0
+	},
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"AnchorMax": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Offsets": {
+		"Left": 14.652206,
+		"Right": 99.0,
+		"Top": 36.43228,
+		"Bottom": 104.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 1.0,
+		"G": 1.0,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"BackgroundBrush": {
+		"$type": "FlaxEngine.GUI.TextureBrush, FlaxEngine.CSharp",
+		"Texture": "4e4cd07748d224323ac1b88623521e72",
+		"Filter": 1
+	},
+	"Enabled": true,
+	"Visible": true,
+	"AutoFocus": true
+}
+	},
+	{
 		"ID": "36d9b6b04c68dd81885ecc8ea050b47f",
 		"TypeName": "FlaxEngine.UIControl",
 		"ParentID": "cea86a8d4ad3ad814408e48cc43347b1",
@@ -316,7 +446,7 @@
 		"Transform": {
 			"Translation": {
 				"X": -600.0,
-				"Y": 262.5,
+				"Y": 162.5,
 				"Z": 0.0
 			}
 		},
@@ -374,7 +504,7 @@
 	"Offsets": {
 		"Left": -650.0,
 		"Right": 1300.0,
-		"Top": 262.5,
+		"Top": 162.5,
 		"Bottom": 75.0
 	},
 	"Scale": {
@@ -410,7 +540,7 @@
 		"Transform": {
 			"Translation": {
 				"X": -475.0,
-				"Y": -45.0,
+				"Y": -70.0,
 				"Z": 0.0
 			}
 		},
@@ -448,7 +578,7 @@
 		"B": 0.91764706,
 		"A": 1.0
 	},
-	"Text": "",
+	"Text": "test",
 	"CaseOption": 0,
 	"Bold": false,
 	"Italic": false,
@@ -476,16 +606,16 @@
 	"Margin": {
 		"Left": 20.0,
 		"Right": 20.0,
-		"Top": 0.0,
-		"Bottom": 0.0
+		"Top": 20.0,
+		"Bottom": 20.0
 	},
 	"ClipText": false,
 	"AutoWidth": false,
 	"AutoHeight": false,
 	"AutoFitText": false,
 	"AutoFitTextRange": {
-		"X": 0.1,
-		"Y": 100.0
+		"X": 18.0,
+		"Y": 32.0
 	},
 	"ClipChildren": true,
 	"CullChildren": true,
@@ -500,7 +630,7 @@
 	"Offsets": {
 		"Left": -525.0,
 		"Right": 500.0,
-		"Top": -75.0,
+		"Top": -100.0,
 		"Bottom": 250.0
 	},
 	"Scale": {
@@ -536,7 +666,7 @@
 		"Transform": {
 			"Translation": {
 				"X": 75.0,
-				"Y": -45.0,
+				"Y": -70.0,
 				"Z": 0.0
 			}
 		},
@@ -574,7 +704,7 @@
 		"B": 0.91764706,
 		"A": 1.0
 	},
-	"Text": "",
+	"Text": "test",
 	"CaseOption": 0,
 	"Bold": false,
 	"Italic": false,
@@ -602,16 +732,16 @@
 	"Margin": {
 		"Left": 20.0,
 		"Right": 20.0,
-		"Top": 0.0,
-		"Bottom": 0.0
+		"Top": 20.0,
+		"Bottom": 20.0
 	},
-	"ClipText": true,
+	"ClipText": false,
 	"AutoWidth": false,
 	"AutoHeight": false,
 	"AutoFitText": false,
 	"AutoFitTextRange": {
-		"X": 0.1,
-		"Y": 100.0
+		"X": 18.0,
+		"Y": 32.0
 	},
 	"ClipChildren": true,
 	"CullChildren": true,
@@ -626,7 +756,7 @@
 	"Offsets": {
 		"Left": 25.0,
 		"Right": 500.0,
-		"Top": -75.0,
+		"Top": -100.0,
 		"Bottom": 250.0
 	},
 	"Scale": {
@@ -661,8 +791,8 @@
 		"Name": "Answer3",
 		"Transform": {
 			"Translation": {
-				"X": -476.42498779296875,
-				"Y": 255.0,
+				"X": -475.0,
+				"Y": 228.338134765625,
 				"Z": 0.0
 			}
 		},
@@ -700,7 +830,7 @@
 		"B": 0.91764706,
 		"A": 1.0
 	},
-	"Text": "",
+	"Text": "test",
 	"CaseOption": 0,
 	"Bold": false,
 	"Italic": false,
@@ -728,16 +858,16 @@
 	"Margin": {
 		"Left": 20.0,
 		"Right": 20.0,
-		"Top": 0.0,
-		"Bottom": 0.0
+		"Top": 20.0,
+		"Bottom": 20.0
 	},
-	"ClipText": true,
+	"ClipText": false,
 	"AutoWidth": false,
 	"AutoHeight": false,
 	"AutoFitText": false,
 	"AutoFitTextRange": {
-		"X": 0.1,
-		"Y": 100.0
+		"X": 18.0,
+		"Y": 32.0
 	},
 	"ClipChildren": true,
 	"CullChildren": true,
@@ -750,9 +880,9 @@
 		"Y": 0.5
 	},
 	"Offsets": {
-		"Left": -526.425,
+		"Left": -525.0,
 		"Right": 500.0,
-		"Top": 225.0,
+		"Top": 198.33813,
 		"Bottom": 250.0
 	},
 	"Scale": {
@@ -788,7 +918,7 @@
 		"Transform": {
 			"Translation": {
 				"X": 75.0,
-				"Y": 255.0,
+				"Y": 228.3382568359375,
 				"Z": 0.0
 			}
 		},
@@ -854,16 +984,16 @@
 	"Margin": {
 		"Left": 20.0,
 		"Right": 20.0,
-		"Top": 0.0,
-		"Bottom": 0.0
+		"Top": 20.0,
+		"Bottom": 20.0
 	},
-	"ClipText": true,
+	"ClipText": false,
 	"AutoWidth": false,
 	"AutoHeight": false,
 	"AutoFitText": false,
 	"AutoFitTextRange": {
-		"X": 0.1,
-		"Y": 100.0
+		"X": 0.0,
+		"Y": 2.0
 	},
 	"ClipChildren": true,
 	"CullChildren": true,
@@ -878,7 +1008,7 @@
 	"Offsets": {
 		"Left": 25.0,
 		"Right": 500.0,
-		"Top": 225.0,
+		"Top": 198.33826,
 		"Bottom": 250.0
 	},
 	"Scale": {

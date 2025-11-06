@@ -1,0 +1,33 @@
+{
+	"ID": "8429bdc64e3baa90d4fba9b2758e554b",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 18,
+	"Question": "Jakie Piekielniki należy zrywać w lesie?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Żadne. One są trujące!"
+		},
+		{
+			"Id": 2,
+			"Answer": "Najlepiej te ukryte pod drzewami"
+		},
+		{
+			"Id": 3,
+			"Answer": "Ładne i twarde"
+		},
+		{
+			"Id": 4,
+			"Answer": "Im mniejsze tym lepsze"
+		}
+	],
+	"CorrectAnswerId": [
+		3
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

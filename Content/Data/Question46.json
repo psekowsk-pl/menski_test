@@ -1,0 +1,35 @@
+{
+	"ID": "d2da43bb46c465d8f6179ebf2cffc519",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 46,
+	"Question": "Jakie są obozy w Górniczej Dolinie?",
+	"QuestionType": 1,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Stary obóz"
+		},
+		{
+			"Id": 2,
+			"Answer": "Nowy obóz"
+		},
+		{
+			"Id": 3,
+			"Answer": "Obóz najemników"
+		},
+		{
+			"Id": 4,
+			"Answer": "Obóz sekty"
+		}
+	],
+	"CorrectAnswerId": [
+		1,
+		2,
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

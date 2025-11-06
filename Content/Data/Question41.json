@@ -1,0 +1,33 @@
+{
+	"ID": "990b7f14482d01e17cf2d99faf8eed1b",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 41,
+	"Question": "Wskaż życiowy cytat:",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Nawet najciemniejsza noc się skończy. A słońce wzejdzie ponownie"
+		},
+		{
+			"Id": 2,
+			"Answer": "Początek jest najważniejszą częścią pracy"
+		},
+		{
+			"Id": 3,
+			"Answer": "W życiu nie ma porażek, są tylko lekcje"
+		},
+		{
+			"Id": 4,
+			"Answer": "Shrek is love, Shrek is life"
+		}
+	],
+	"CorrectAnswerId": [
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

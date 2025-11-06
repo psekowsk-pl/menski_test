@@ -1,0 +1,33 @@
+{
+	"ID": "3a3b34e74b4561ea5430c482c7e38139",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 45,
+	"Question": "Mało kto o tym wie, ale jest jedna osoba poza Thorem, która może podnieść jego młot. Kto to jest?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Żona Thora"
+		},
+		{
+			"Id": 2,
+			"Answer": "Tony Stark"
+		},
+		{
+			"Id": 3,
+			"Answer": "Captain Marvel"
+		},
+		{
+			"Id": 4,
+			"Answer": "Ricardo Milos"
+		}
+	],
+	"CorrectAnswerId": [
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

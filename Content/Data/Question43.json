@@ -1,0 +1,33 @@
+{
+	"ID": "2e7f605047299df3c7ff2db5455ef35e",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 43,
+	"Question": "Co oznacza określenie Aniki?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Tatuś"
+		},
+		{
+			"Id": 2,
+			"Answer": "Starszy braciszek"
+		},
+		{
+			"Id": 3,
+			"Answer": "Wujaszek"
+		},
+		{
+			"Id": 4,
+			"Answer": "Syneczek"
+		}
+	],
+	"CorrectAnswerId": [
+		2
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

@@ -1,0 +1,36 @@
+{
+	"ID": "7b9cfccb45f8f89995cd848674858abe",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 15,
+	"Question": "Wskaż wrogów Ricardo:",
+	"QuestionType": 1,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Putin"
+		},
+		{
+			"Id": 2,
+			"Answer": "Ziemniaczany Lord"
+		},
+		{
+			"Id": 3,
+			"Answer": "Anime Sauron Dziewczynka"
+		},
+		{
+			"Id": 4,
+			"Answer": "Ten jebany skurwysyński krasnal zdrajca, kurwa jebana, szmata pierdolona"
+		}
+	],
+	"CorrectAnswerId": [
+		1,
+		2,
+		3,
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

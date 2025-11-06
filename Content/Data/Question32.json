@@ -1,0 +1,33 @@
+{
+	"ID": "5c1cd43447acc3b59def8a9a9d8ca70c",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 32,
+	"Question": "Dlaczego YouTube w seksistowski sposób, blokuje materiały z pienknymi menszczysnami?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Youtube dba o swoją społeczność XD"
+		},
+		{
+			"Id": 2,
+			"Answer": "Nie można być seksistą wobec mężczyzn :)"
+		},
+		{
+			"Id": 3,
+			"Answer": "Oni boją się wszechpotęgi pienknych menszczysn"
+		},
+		{
+			"Id": 4,
+			"Answer": "Najwidoczniej mężczyźni sobie na to zasłużyli"
+		}
+	],
+	"CorrectAnswerId": [
+		3
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

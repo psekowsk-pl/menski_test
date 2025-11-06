@@ -1,0 +1,33 @@
+{
+	"ID": "c90d78c540e4ab227c4a749eac3c7dae",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 22,
+	"Question": "Dlaczego w Gothic I nie można rozmawiać z kobietami?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Pierwsza część Gothica jest seksistowska"
+		},
+		{
+			"Id": 2,
+			"Answer": "Gomez zabrał wszystkie ładne dupcie do siebie :("
+		},
+		{
+			"Id": 3,
+			"Answer": "Twórcy zapomnieli napisać odpowiednich dialogów"
+		},
+		{
+			"Id": 4,
+			"Answer": "Bo to męska gra"
+		}
+	],
+	"CorrectAnswerId": [
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

@@ -1,0 +1,33 @@
+{
+	"ID": "902a5b054d4c63305913e68000549992",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 13,
+	"Question": "Z pomocą jakiego sprzętu, można pokonać dyktatora?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Czołgiem"
+		},
+		{
+			"Id": 2,
+			"Answer": "Demokracją"
+		},
+		{
+			"Id": 3,
+			"Answer": "Faktami"
+		},
+		{
+			"Id": 4,
+			"Answer": "Wanną i szamponem"
+		}
+	],
+	"CorrectAnswerId": [
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

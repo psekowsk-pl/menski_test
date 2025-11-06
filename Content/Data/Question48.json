@@ -1,0 +1,33 @@
+{
+	"ID": "393dfdef4e853f29d1018eb4822cbcdb",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 48,
+	"Question": "Co się stanie, kiedy wypijesz szybkiego śledzia?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Szybciej biegniesz"
+		},
+		{
+			"Id": 2,
+			"Answer": "To jest mocny alkohol, po którym wykitujesz"
+		},
+		{
+			"Id": 3,
+			"Answer": "Wyplujesz go, bo jest wstrętny"
+		},
+		{
+			"Id": 4,
+			"Answer": "Dzięki niemu, będziesz mieć bardziej intensywny mleczny start"
+		}
+	],
+	"CorrectAnswerId": [
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}

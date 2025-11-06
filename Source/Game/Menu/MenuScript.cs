@@ -5,6 +5,7 @@ namespace Game;
 
 public class MenuScript : Script
 {
+    public Texture[] Textures { get; set; }
     public UICanvas MainMenu {  get; set; }
     public UIControl LeaveButton { get; set; }
     public UIControl StartButton { get; set; }
@@ -12,6 +13,14 @@ public class MenuScript : Script
 
     public override void OnStart()
     {
+        foreach (var texture in Textures)
+        {
+            if (!texture.IsLoaded)
+            {
+                texture.WaitForLoaded();
+            }
+        }
+        
         MainMenu.IsActive = true;
         LeaveButton.Get<Button>().ButtonClicked += ExitGame;
         StartButton.Get<Button>().ButtonClicked += StartGame;

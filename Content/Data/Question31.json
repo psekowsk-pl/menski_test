@@ -1,0 +1,36 @@
+{
+	"ID": "8cd04a1e45461e48fb6794839d0fd3d7",
+	"TypeName": "Game.QuestionData",
+	"EngineBuild": 6705,
+	"Data": {
+	"Id": 31,
+	"Question": "Czy MikuMiku jest męska?",
+	"QuestionType": 0,
+	"Answers": [
+		{
+			"Id": 1,
+			"Answer": "Oczywiście"
+		},
+		{
+			"Id": 2,
+			"Answer": "Tak."
+		},
+		{
+			"Id": 3,
+			"Answer": "A co? Ma Ci pokazać swojego piekielnika?"
+		},
+		{
+			"Id": 4,
+			"Answer": "Zagrała w Gothiczka 1, 2 i Noc Kruka, co oznacza, że jest Certyfikowanym Pienknym Menszczysnom"
+		}
+	],
+	"CorrectAnswerId": [
+		1,
+		2,
+		3,
+		4
+	],
+	"CorrectObject": false,
+	"DisableVideo": false
+}
+}
